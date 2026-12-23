@@ -1,41 +1,49 @@
-import { Phone, MessageCircle } from 'lucide-react'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#160D08] text-[#D4BC9A] py-14 px-6 md:px-12 border-t border-[#D4A359]/35">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-        <div>
-          <p className="font-display text-2xl font-bold text-[#E6D5BE] tracking-wider">
-            PATWA HAVELI
-          </p>
-          <p className="text-xs uppercase tracking-[0.2em] text-[#D4A359] mt-1.5">
-            Near Toorji Ka Jhalra • Old Walled City, Jodhpur, Rajasthan 342001
+    <footer className="w-full bg-[#6B2D1A] text-[#F8F4EE] py-20 px-6 md:px-12">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-[#F8F4EE]/15">
+        <div className="md:col-span-5">
+          <p className="font-serif text-2xl tracking-[0.22em] uppercase">Patwa Haveli</p>
+          <p className="text-xs text-[#F8F4EE]/75 mt-2">www.patwahavelijodhpur.com</p>
+          <p className="text-sm text-[#F8F4EE]/80 mt-4 leading-relaxed max-w-sm">
+            Near Toorji Ka Jhalra, Makrana Mohalla, Old Walled City, Jodhpur, Rajasthan 342001
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="md:col-span-4 flex flex-col gap-3">
+          <span className="text-[11px] uppercase tracking-[0.22em] text-[#F8F4EE]/65">
+            Reservations
+          </span>
           <a
             href={buildWhatsAppBookingUrl('General Stay Inquiry')}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#D4A359] text-[#1F130C] text-xs uppercase tracking-[0.18em] font-semibold hover:bg-[#E8B968] transition-colors"
+            className="text-sm text-[#F8F4EE] underline underline-offset-4 decoration-[#B89352] hover:opacity-80 transition-opacity w-fit"
           >
-            <MessageCircle size={15} />
-            <span>WhatsApp Concierge</span>
+            Inquire via WhatsApp →
           </a>
+        </div>
+
+        <div className="md:col-span-3 flex flex-col gap-3">
+          <span className="text-[11px] uppercase tracking-[0.22em] text-[#F8F4EE]/65">
+            Connect
+          </span>
           <a
-            href="tel:+912912600000"
-            className="inline-flex items-center gap-2 px-4 py-2.5 border border-[#D4A359]/50 text-[#E6D5BE] text-xs uppercase tracking-[0.18em] hover:bg-[#2C1B12] transition-colors"
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-[#F8F4EE]/85 hover:text-[#F8F4EE] transition-colors w-fit"
           >
-            <Phone size={15} className="text-[#D4A359]" />
-            <span>+91 291 260 0000</span>
+            Instagram
           </a>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto mt-10 pt-6 border-t border-[#D4A359]/15 text-xs text-[#D4BC9A]/60">
-        © {new Date().getFullYear()} Patwa Haveli Heritage Hospitality. Built with Chhitar Sandstone &amp; Ancestral Timber.
+      <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#F8F4EE]/65">
+        <span>© {new Date().getFullYear()} Patwa Haveli, Jodhpur. All rights reserved.</span>
+        <span className="uppercase tracking-[0.2em] text-[10px]">Managed by VECTORA</span>
       </div>
     </footer>
   )

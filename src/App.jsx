@@ -4,10 +4,11 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 import Navbar from './components/Navbar'
-import GateHeroScroll from './components/GateHeroScroll'
-import MapNavigationScroll from './components/MapNavigationScroll'
-import WoodenRoofsSection from './components/WoodenRoofsSection'
-import SuitesSection from './components/SuitesSection'
+import Hero from './components/Hero'
+import StorySection from './components/StorySection'
+import ChambersSection from './components/ChambersSection'
+import SpacesSection from './components/SpacesSection'
+import LocationSection from './components/LocationSection'
 import Footer from './components/Footer'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -16,6 +17,9 @@ export default function App() {
   const lenisRef = useRef(null)
 
   useEffect(() => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (prefersReduced) return
+
     const lenis = new Lenis({
       duration: 1.25,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -46,13 +50,14 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#1F130C] text-[#E6D5BE]">
+    <div className="min-h-screen bg-[#F8F4EE] text-[#2B211E]">
       <Navbar onScrollTo={handleScrollTo} />
       <main>
-        <GateHeroScroll />
-        <MapNavigationScroll onExploreHaveli={() => handleScrollTo('#roofs')} />
-        <WoodenRoofsSection />
-        <SuitesSection />
+        <Hero />
+        <StorySection />
+        <ChambersSection />
+        <SpacesSection />
+        <LocationSection />
       </main>
       <Footer />
     </div>
