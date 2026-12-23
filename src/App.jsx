@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import EditorialShowcase from './components/EditorialShowcase'
 import StorySection from './components/StorySection'
 import ChambersSection from './components/ChambersSection'
 import SpacesSection from './components/SpacesSection'
@@ -54,6 +55,7 @@ export default function App() {
       <Navbar onScrollTo={handleScrollTo} />
       <main>
         <Hero />
+        <EditorialShowcase />
         <StorySection />
         <ChambersSection />
         <SpacesSection />
