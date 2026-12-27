@@ -1,83 +1,155 @@
-import { useEffect, useRef } from 'react'
-import gsap from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import facadeImg from '../assets/facade-jharokha.jpg'
-
-gsap.registerPlugin(ScrollTrigger)
+import { useState, useEffect, useCallback } from 'react'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { HERO_SLIDES } from '../data/heroSlides'
+import { buildWhatsAppBookingUrl } from '../config/contact'
 
 export default function Hero() {
-  const sectionRef = useRef(null)
-  const imgRef = useRef(null)
-  const textRef = useRef(null)
+  const [index, setIndex] = useState(0)
+  const [paused, setPaused] = useState(false)
+
+  const prev = useCallback(() => {
+    setIndex((i) => (i === 0 ? HERO_SLIDES.length - 1 : i - 1))
+  }, [])
+
+  const next = useCallback(() => {
+    setIndex((i) => (i === HERO_SLIDES.length - 1 ? 0 : i + 1))
+  }, [])
 
   useEffect(() => {
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (prefersReduced) return
+    const onKeyDown = (e) => {
+      if (e.key === 'ArrowLeft') prev()
+      if (e.key === 'ArrowRight') next()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [prev, next])
 
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        textRef.current,
-        { opacity: 0, y: 24 },
-        { opacity: 1, y: 0, duration: 1.2, ease: 'power3.out', delay: 0.2 }
-      )
+  useEffect(() => {
+    if (paused) return
+    const timer = setInterval(next, 6500)
+    return () => clearInterval(timer)
+  }, [paused, next])
 
-      gsap.fromTo(
-        imgRef.current,
-        { scale: 1.04 },
-        {
-          scale: 1,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: 'top top',
-            end: 'bottom top',
-            scrub: true,
-          },
-        }
-      )
-    }, sectionRef)
-
-    return () => ctx.revert()
-  }, [])
+  const slide = HERO_SLIDES[index]
 
   return (
     <section
       id="hero"
-      ref={sectionRef}
-      className="relative w-full h-[100svh] min-h-[620px] overflow-hidden flex items-center justify-center bg-[#2B211E]"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+      className="relative w-full h-[100svh] min-h-[660px] overflow-hidden flex flex-col justify-between bg-[#2B211E] text-[#F8F4EE]"
     >
+      {/* Full-Bleed Active Slide Image */}
       <img
-        ref={imgRef}
-        src={facadeImg}
-        alt="Carved red sandstone jharokha facade of Patwa Haveli in Jodhpur"
-        className="absolute inset-0 w-full h-full object-cover"
+        key={slide.id}
+        src={slide.image}
+        alt={slide.alt}
+        className="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
       />
 
-      {/* Subtle warm dark gradient scrims for crisp legibility */}
+      {/* Warm Dark Gradient Scrims */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'linear-gradient(to bottom, rgba(43,33,30,0.58) 0%, rgba(43,33,30,0.28) 45%, rgba(43,33,30,0.68) 100%)',
+            'linear-gradient(to bottom, rgba(43,33,30,0.62) 0%, rgba(43,33,30,0.28) 45%, rgba(43,33,30,0.82) 100%)',
         }}
       />
 
-      <div ref={textRef} className="relative z-10 max-w-3xl mx-auto px-6 text-center text-[#F8F4EE]">
-        <p className="text-[11px] uppercase tracking-[0.26em] text-[#F8F4EE]/85 mb-5">
-          Old Walled City • Jodhpur
+      {/* Top Spacer for Fixed Navbar */}
+      <div className="h-20 relative z-10" />
+
+      {/* Center Editorial Lockup */}
+      <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
+        <p className="text-[11px] uppercase tracking-[0.26em] text-[#F8F4EE]/85 mb-4">
+          {slide.eyebrow}
         </p>
-        <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-light leading-[1.1] tracking-wide">
-          Living <span className="italic">History</span> in the Heart of the Blue City
+        <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-light leading-[1.08] tracking-wide">
+          {slide.title}
         </h1>
-        <p className="mt-6 max-w-xl mx-auto text-sm sm:text-base text-[#F8F4EE]/85 font-light leading-relaxed">
-          An intimate seven-room ancestral haveli carved in red sandstone, sheltered beneath hand-hewn wooden roofs.
+        <p className="mt-5 max-w-xl mx-auto text-sm sm:text-base text-[#F8F4EE]/85 font-light leading-relaxed">
+          {slide.subtitle}
         </p>
+
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-5">
+          <a
+            href="#story"
+            className="px-6 py-2.5 border border-[#F8F4EE]/45 text-[11px] uppercase tracking-[0.22em] text-[#F8F4EE] hover:bg-[#F8F4EE] hover:text-[#2B211E] transition-colors"
+          >
+            Explore the Sanctuary
+          </a>
+          <a
+            href={buildWhatsAppBookingUrl(slide.bookingLabel, slide.tariff)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-6 py-2.5 bg-[#9E472A] text-[#F8F4EE] text-[11px] uppercase tracking-[0.22em] hover:bg-[#6B2D1A] transition-colors"
+          >
+            Book Stay
+          </a>
+        </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-center">
-        <span className="text-[10px] uppercase tracking-[0.28em] text-[#F8F4EE]/80">
-          Scroll to Explore
-        </span>
+      {/* Bottom Editorial Bar: Segmented Tabs, Prev/Next & Thumbnails */}
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pb-6 pt-4">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-t border-[#F8F4EE]/20 pt-4">
+          {/* Segmented Progress / Indicator Tabs */}
+          <div className="flex flex-wrap items-center gap-3 sm:gap-5">
+            {HERO_SLIDES.map((s, idx) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => setIndex(idx)}
+                className={`text-[10px] sm:text-[11px] uppercase tracking-[0.2em] pb-1 border-b transition-colors cursor-pointer ${
+                  idx === index
+                    ? 'text-[#F8F4EE] border-[#B89352]'
+                    : 'text-[#F8F4EE]/55 border-transparent hover:text-[#F8F4EE]/85'
+                }`}
+              >
+                {s.tabLabel}
+              </button>
+            ))}
+          </div>
+
+          {/* Thumbnail Previews + Prev/Next */}
+          <div className="flex items-center justify-between lg:justify-end gap-4">
+            <div className="flex items-center gap-2">
+              {HERO_SLIDES.map((s, idx) => (
+                <button
+                  key={s.id}
+                  type="button"
+                  aria-label={`Select ${s.tabLabel}`}
+                  onClick={() => setIndex(idx)}
+                  className={`w-10 h-7 overflow-hidden border transition-all cursor-pointer ${
+                    idx === index ? 'border-[#B89352] opacity-100 scale-105' : 'border-[#F8F4EE]/25 opacity-55 hover:opacity-85'
+                  }`}
+                >
+                  <img src={s.image} alt="" className="w-full h-full object-cover" />
+                </button>
+              ))}
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={prev}
+                aria-label="Previous slide"
+                className="p-2 border border-[#F8F4EE]/30 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
+              >
+                <ChevronLeft size={16} />
+              </button>
+              <button
+                type="button"
+                onClick={next}
+                aria-label="Next slide"
+                className="p-2 border border-[#F8F4EE]/30 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
+              >
+                <ChevronRight size={16} />
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   )
