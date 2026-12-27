@@ -1,7 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { HERO_SLIDES } from '../data/heroSlides'
-import { buildWhatsAppBookingUrl } from '../config/contact'
 
 export default function Hero() {
   const [index, setIndex] = useState(0)
@@ -39,9 +38,9 @@ export default function Hero() {
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
-      className="relative w-full h-[100svh] min-h-[660px] overflow-hidden flex flex-col justify-between bg-[#2B211E] text-[#F8F4EE]"
+      className="relative w-full h-[100svh] min-h-[660px] overflow-hidden flex flex-col justify-end bg-[#2B211E] text-[#F8F4EE]"
     >
-      {/* Full-Bleed Active Slide Image */}
+      {/* Full-Bleed Unobstructed Heritage Photograph */}
       <img
         key={slide.id}
         src={slide.image}
@@ -49,51 +48,17 @@ export default function Hero() {
         className="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
       />
 
-      {/* Warm Dark Gradient Scrims */}
+      {/* Subtle Bottom-Only Scrim for Switcher Bar Legibility */}
       <div
-        className="absolute inset-0 pointer-events-none"
+        className="absolute inset-x-0 bottom-0 h-40 pointer-events-none"
         style={{
-          background:
-            'linear-gradient(to bottom, rgba(43,33,30,0.62) 0%, rgba(43,33,30,0.28) 45%, rgba(43,33,30,0.82) 100%)',
+          background: 'linear-gradient(to top, rgba(43,33,30,0.72) 0%, rgba(43,33,30,0) 100%)',
         }}
       />
 
-      {/* Top Spacer for Fixed Navbar */}
-      <div className="h-20 relative z-10" />
-
-      {/* Center Editorial Lockup */}
-      <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
-        <p className="text-[11px] uppercase tracking-[0.26em] text-[#F8F4EE]/85 mb-4">
-          {slide.eyebrow}
-        </p>
-        <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-light leading-[1.08] tracking-wide">
-          {slide.title}
-        </h1>
-        <p className="mt-5 max-w-xl mx-auto text-sm sm:text-base text-[#F8F4EE]/85 font-light leading-relaxed">
-          {slide.subtitle}
-        </p>
-
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-5">
-          <a
-            href="#story"
-            className="px-6 py-2.5 border border-[#F8F4EE]/45 text-[11px] uppercase tracking-[0.22em] text-[#F8F4EE] hover:bg-[#F8F4EE] hover:text-[#2B211E] transition-colors"
-          >
-            Explore the Sanctuary
-          </a>
-          <a
-            href={buildWhatsAppBookingUrl(slide.bookingLabel, slide.tariff)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-6 py-2.5 bg-[#9E472A] text-[#F8F4EE] text-[11px] uppercase tracking-[0.22em] hover:bg-[#6B2D1A] transition-colors"
-          >
-            Book Stay
-          </a>
-        </div>
-      </div>
-
       {/* Bottom Editorial Bar: Segmented Tabs, Prev/Next & Thumbnails */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pb-6 pt-4">
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-t border-[#F8F4EE]/20 pt-4">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-t border-[#F8F4EE]/25 pt-4">
           {/* Segmented Progress / Indicator Tabs */}
           <div className="flex flex-wrap items-center gap-3 sm:gap-5">
             {HERO_SLIDES.map((s, idx) => (
@@ -104,7 +69,7 @@ export default function Hero() {
                 className={`text-[10px] sm:text-[11px] uppercase tracking-[0.2em] pb-1 border-b transition-colors cursor-pointer ${
                   idx === index
                     ? 'text-[#F8F4EE] border-[#B89352]'
-                    : 'text-[#F8F4EE]/55 border-transparent hover:text-[#F8F4EE]/85'
+                    : 'text-[#F8F4EE]/60 border-transparent hover:text-[#F8F4EE]/90'
                 }`}
               >
                 {s.tabLabel}
@@ -122,7 +87,9 @@ export default function Hero() {
                   aria-label={`Select ${s.tabLabel}`}
                   onClick={() => setIndex(idx)}
                   className={`w-10 h-7 overflow-hidden border transition-all cursor-pointer ${
-                    idx === index ? 'border-[#B89352] opacity-100 scale-105' : 'border-[#F8F4EE]/25 opacity-55 hover:opacity-85'
+                    idx === index
+                      ? 'border-[#B89352] opacity-100 scale-105'
+                      : 'border-[#F8F4EE]/30 opacity-60 hover:opacity-90'
                   }`}
                 >
                   <img src={s.image} alt="" className="w-full h-full object-cover" />
@@ -135,7 +102,7 @@ export default function Hero() {
                 type="button"
                 onClick={prev}
                 aria-label="Previous slide"
-                className="p-2 border border-[#F8F4EE]/30 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
+                className="p-2 border border-[#F8F4EE]/35 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
               >
                 <ChevronLeft size={16} />
               </button>
@@ -143,7 +110,7 @@ export default function Hero() {
                 type="button"
                 onClick={next}
                 aria-label="Next slide"
-                className="p-2 border border-[#F8F4EE]/30 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
+                className="p-2 border border-[#F8F4EE]/35 text-[#F8F4EE] hover:bg-[#9E472A] hover:border-[#9E472A] transition-colors cursor-pointer"
               >
                 <ChevronRight size={16} />
               </button>
