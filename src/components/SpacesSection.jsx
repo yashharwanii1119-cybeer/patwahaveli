@@ -1,4 +1,4 @@
-import corridorImg from '../assets/corridor-spaces.jpg'
+import facadeImg from '../assets/facade-jharokha.jpg'
 
 export default function SpacesSection() {
   return (
@@ -22,8 +22,8 @@ export default function SpacesSection() {
 
         <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
           <img
-            src={corridorImg}
-            alt="Sunlit lime-washed corridor at Patwa Haveli with wooden doorway, red arched transoms, and terracotta horse sculpture"
+            src={facadeImg}
+            alt="Carved red sandstone jharokha facade of Patwa Haveli in Jodhpur"
             className="w-full aspect-[16/10] object-cover"
           />
         </div>

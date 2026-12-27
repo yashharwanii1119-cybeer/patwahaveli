@@ -1,7 +1,6 @@
 import facadeImg from '../assets/facade-jharokha.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
-import corridorImg from '../assets/corridor-spaces.jpg'
 
 export const HERO_SLIDES = [
   {
@@ -21,11 +20,5 @@ export const HERO_SLIDES = [
     tabLabel: '03 — Chamber Five',
     image: chamberFive,
     alt: 'Chamber 5 behind heavy studded dark antique wooden doorway at Patwa Haveli',
-  },
-  {
-    id: '04',
-    tabLabel: '04 — Threaded Corridor',
-    image: corridorImg,
-    alt: 'Sunlit lime-washed corridor at Patwa Haveli',
   },
 ]

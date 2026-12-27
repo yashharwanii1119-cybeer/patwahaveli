@@ -3,7 +3,6 @@ import { ChevronLeft, ChevronRight } from 'lucide-react'
 import facadeImg from '../assets/facade-jharokha.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
-import corridorImg from '../assets/corridor-spaces.jpg'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 const SLIDES = [
@@ -34,14 +33,6 @@ const SLIDES = [
     alt: 'Chamber 5 behind heavy studded antique wooden doorway',
     chamberName: 'Chamber Five — The Darwaza Room',
     tariff: '₹12,500',
-  },
-  {
-    category: 'Spaces & Courtyards',
-    title: 'Light, Lime & Quiet Corners',
-    subtitle: 'Sunlit Lime-Washed Corridors',
-    desc: 'Antique wooden doorways, red arched cutout transoms, and handcrafted terracotta sculptures bathed in afternoon light.',
-    image: corridorImg,
-    alt: 'Sunlit lime-washed corridor at Patwa Haveli',
   },
 ]
 
