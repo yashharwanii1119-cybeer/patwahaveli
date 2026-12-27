@@ -7,7 +7,7 @@ export default function Hero() {
   useEffect(() => {
     const timer = setInterval(() => {
       setIndex((i) => (i === HERO_SLIDES.length - 1 ? 0 : i + 1))
-    }, 1000)
+    }, 3000)
     return () => clearInterval(timer)
   }, [])
 
