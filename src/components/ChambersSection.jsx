@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import chamberOneImg from '../assets/IMG_9902.JPG'
 import familyCourtyardImg from '../assets/IMG_9906.JPG'
+import redArchSanctuaryImg from '../assets/IMG_9899.JPG'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -32,7 +32,7 @@ const CHAMBERS = [
     num: '03',
     name: 'The Red-Trimmed Arch Sanctuary',
     subtitle: 'Brass Vessel Niches • Wooden Shutters',
-    image: chamberRedArch,
+    image: redArchSanctuaryImg,
     alt: 'Red-trimmed arched sanctuary suite with brass vessel niches and recessed black wooden shutter window',
     desc: 'Framed by a carved terracotta archway and sheer saffron-red curtains, this quiet suite features recessed black wooden shutters and lime-washed alcoves.',
     tariff: '₹14,500',

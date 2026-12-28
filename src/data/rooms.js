@@ -7,6 +7,7 @@ import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import chamberOneImg from '../assets/IMG_9902.JPG'
 import chamberOneLoungeImg from '../assets/IMG_9904.JPG'
 import familyCourtyardImg from '../assets/IMG_9906.JPG'
+import redArchSanctuaryImg from '../assets/IMG_9899.JPG'
 
 export const ROOMS = [
   {
@@ -46,7 +47,11 @@ export const ROOMS = [
     theme: 'Terracotta Arch • Brass Vessel Niches',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹14,500',
-    image: chamberRedArch,
+    image: redArchSanctuaryImg,
+    images: [
+      { src: redArchSanctuaryImg, alt: 'The Red-Trimmed Arch Sanctuary with dark timber beamed ceiling, red-trimmed windows, and teal floral bedding' },
+      { src: chamberRedArch, alt: 'Carved terracotta archway and brass vessel niches inside The Red-Trimmed Arch Sanctuary' },
+    ],
     alt: 'Red-Trimmed Arch Sanctuary at Patwa Haweli',
     desc: 'Carved terracotta archway, sheer saffron curtains, and recessed black wooden shutters.',
   },
