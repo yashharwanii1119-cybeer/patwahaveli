@@ -28,25 +28,27 @@ export default function RoomsSection({ onBookRoom }) {
               className="bg-[#EFE8DE]/60 border border-[#6B2D1A]/14 flex flex-col justify-between transition-colors hover:bg-[#EFE8DE]"
             >
               <div>
-                <div className="relative overflow-hidden bg-[#EFE8DE]">
-                  <img
-                    src={room.image}
-                    alt={room.alt}
-                    className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow transition-transform duration-700 hover:scale-[1.03]"
-                  />
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      setLightboxRoom(room)
-                      setLightboxIdx(0)
-                    }}
-                    className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2B211E]/80 text-[#F8F4EE] border border-[#B89352]/40 text-[10px] uppercase tracking-[0.18em] hover:bg-[#9E472A] transition-colors cursor-pointer"
-                  >
-                    <Maximize2 size={11} />
-                    <span>View Full Image</span>
-                  </button>
-                </div>
+                {room.image && (
+                  <div className="relative overflow-hidden bg-[#EFE8DE]">
+                    <img
+                      src={room.image}
+                      alt={room.alt}
+                      className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow transition-transform duration-700 hover:scale-[1.03]"
+                    />
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation()
+                        setLightboxRoom(room)
+                        setLightboxIdx(0)
+                      }}
+                      className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2B211E]/80 text-[#F8F4EE] border border-[#B89352]/40 text-[10px] uppercase tracking-[0.18em] hover:bg-[#9E472A] transition-colors cursor-pointer"
+                    >
+                      <Maximize2 size={11} />
+                      <span>View Full Image</span>
+                    </button>
+                  </div>
+                )}
                 <div className="p-6">
                   <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-[#6E625B] mb-2">
                     <span className="font-serif text-lg text-[#B89352]">Chamber {room.num}</span>

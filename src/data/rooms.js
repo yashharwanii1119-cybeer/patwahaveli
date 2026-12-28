@@ -1,4 +1,3 @@
-import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
@@ -56,8 +55,6 @@ export const ROOMS = [
     theme: 'Mehrangarh Horizon • Evening Seating',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹15,000',
-    image: fortTerraceNightImg,
-    alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night',
     desc: 'Direct access to the evening rooftop terrace overlooking illuminated Mehrangarh Fort.',
   },
   {
@@ -67,8 +64,6 @@ export const ROOMS = [
     theme: 'Marigold Yellow • Studded Antique Door',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹12,500',
-    image: chamberFive,
-    alt: 'Chamber Five at Patwa Haweli',
     desc: 'Behind a heavy studded antique wooden doorway marked with a brass numeral 5.',
   },
   {
@@ -78,8 +73,6 @@ export const ROOMS = [
     theme: 'Indigo & Ochre • Hand-Painted Walls',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹12,000',
-    image: canopyEveningImg,
-    alt: 'Brass Artefact Alcove at Patwa Haweli',
     desc: 'Quiet ground-level chamber with Rajasthani wall paintings and heirloom brass decoratives.',
   },
   {
@@ -89,8 +82,6 @@ export const ROOMS = [
     theme: 'Sandstone Ochre • Rooftop Access',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹15,500',
-    image: fortTerraceNightImg,
-    alt: 'Chhatri Terrace Chamber at Patwa Haweli',
     desc: 'Upper-floor sanctuary with direct access to the Al-Fresco rooftop dining terrace.',
   },
 ]

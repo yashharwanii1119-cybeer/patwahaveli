@@ -23,7 +23,11 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
   }, [initialRoomId])
 
   const room = ROOMS.find((r) => r.id === selectedId) || ROOMS[0]
-  const gallery = room.images?.length ? room.images : [{ src: room.image, alt: room.alt }]
+  const gallery = room.images?.length
+    ? room.images
+    : room.image
+    ? [{ src: room.image, alt: room.alt }]
+    : []
   const activeSlide = gallery[slideIdx] || gallery[0]
 
   const prevSlide = () => setSlideIdx((i) => (i === 0 ? gallery.length - 1 : i - 1))
@@ -69,25 +73,26 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left: Slideable Room Gallery & Room Switcher */}
           <div className="lg:col-span-6 space-y-6">
-            <div
-              onTouchStart={handleTouchStart}
-              onTouchEnd={handleTouchEnd}
-              className="relative overflow-hidden bg-[#EFE8DE] border border-[#6B2D1A]/14 select-none"
-            >
-              <img
-                src={activeSlide.src}
-                alt={activeSlide.alt}
-                className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-              />
-
-              <button
-                type="button"
-                onClick={() => setLightboxOpen(true)}
-                className="absolute top-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2B211E]/80 text-[#F8F4EE] border border-[#B89352]/40 text-[10px] uppercase tracking-[0.18em] hover:bg-[#9E472A] transition-colors cursor-pointer"
+            {activeSlide && (
+              <div
+                onTouchStart={handleTouchStart}
+                onTouchEnd={handleTouchEnd}
+                className="relative overflow-hidden bg-[#EFE8DE] border border-[#6B2D1A]/14 select-none"
               >
-                <Maximize2 size={11} />
-                <span>View Full Image</span>
-              </button>
+                <img
+                  src={activeSlide.src}
+                  alt={activeSlide.alt}
+                  className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
+                />
+
+                <button
+                  type="button"
+                  onClick={() => setLightboxOpen(true)}
+                  className="absolute top-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2B211E]/80 text-[#F8F4EE] border border-[#B89352]/40 text-[10px] uppercase tracking-[0.18em] hover:bg-[#9E472A] transition-colors cursor-pointer"
+                >
+                  <Maximize2 size={11} />
+                  <span>View Full Image</span>
+                </button>
 
               {gallery.length > 1 && (
                 <>
@@ -123,7 +128,8 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
                   </div>
                 </>
               )}
-            </div>
+              </div>
+            )}
 
             <div>
               <p className="text-[11px] uppercase tracking-[0.22em] text-[#B85A3A]">
