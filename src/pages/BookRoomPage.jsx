@@ -1,12 +1,14 @@
 import { useState, useEffect, useRef } from 'react'
-import { ArrowLeft, Calendar, Users, ChevronLeft, ChevronRight } from 'lucide-react'
+import { ArrowLeft, Calendar, Users, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react'
 import { ROOMS } from '../data/rooms'
 import { AGODA_INFO } from '../data/agodaInfo'
 import { buildWhatsAppBookingUrl } from '../config/contact'
+import ChamberLightbox from '../components/ChamberLightbox'
 
 export default function BookRoomPage({ initialRoomId, onBackHome }) {
   const [selectedId, setSelectedId] = useState(initialRoomId || ROOMS[0].id)
   const [slideIdx, setSlideIdx] = useState(0)
+  const [lightboxOpen, setLightboxOpen] = useState(false)
   const [checkIn, setCheckIn] = useState('')
   const [checkOut, setCheckOut] = useState('')
   const [guests, setGuests] = useState('2')
@@ -77,6 +79,15 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
                 alt={activeSlide.alt}
                 className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
               />
+
+              <button
+                type="button"
+                onClick={() => setLightboxOpen(true)}
+                className="absolute top-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2B211E]/80 text-[#F8F4EE] border border-[#B89352]/40 text-[10px] uppercase tracking-[0.18em] hover:bg-[#9E472A] transition-colors cursor-pointer"
+              >
+                <Maximize2 size={11} />
+                <span>View Full Image</span>
+              </button>
 
               {gallery.length > 1 && (
                 <>
@@ -230,6 +241,15 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
           </div>
         </div>
       </div>
+
+      {lightboxOpen && (
+        <ChamberLightbox
+          room={room}
+          slideIndex={slideIdx}
+          onChangeSlide={setSlideIdx}
+          onClose={() => setLightboxOpen(false)}
+        />
+      )}
     </div>
   )
 }
