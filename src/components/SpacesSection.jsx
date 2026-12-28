@@ -2,6 +2,8 @@ import courtImg from '../assets/court-1.jpg'
 import courtTwoImg from '../assets/court-2.jpg'
 import entranceImg from '../assets/entrance.jpg'
 import terraceImg from '../assets/terrace.jpg'
+import fortTerraceNightImg from '../assets/IMG_9840.JPG'
+import jaaliDuskImg from '../assets/IMG_9843.JPG'
 
 export default function SpacesSection() {
   return (
@@ -53,6 +55,20 @@ export default function SpacesSection() {
             <img
               src={terraceImg}
               alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
+              className="w-full aspect-[4/3] object-cover haweli-photo-glow"
+            />
+          </div>
+          <div className="overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={fortTerraceNightImg}
+              alt="Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night"
+              className="w-full aspect-[4/3] object-cover haweli-photo-glow"
+            />
+          </div>
+          <div className="overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={jaaliDuskImg}
+              alt="Lantern-lit carved jaali parapet wall and potted plants at dusk"
               className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
