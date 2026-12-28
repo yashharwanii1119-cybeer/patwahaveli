@@ -75,7 +75,7 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
               <img
                 src={activeSlide.src}
                 alt={activeSlide.alt}
-                className="w-full aspect-[4/3] object-cover object-center haweli-photo-glow"
+                className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
               />
 
               {gallery.length > 1 && (

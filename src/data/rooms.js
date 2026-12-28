@@ -6,6 +6,7 @@ import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import chamberOneImg from '../assets/IMG_9902.JPG'
 import chamberOneLoungeImg from '../assets/IMG_9904.JPG'
+import familyCourtyardImg from '../assets/IMG_9906.JPG'
 
 export const ROOMS = [
   {
@@ -30,7 +31,11 @@ export const ROOMS = [
     theme: 'Saffron & Teak • Carved Jharokha',
     specs: '4 Guests • En-suite Bath • AC',
     tariff: '₹16,500',
-    image: jaaliDuskImg,
+    image: familyCourtyardImg,
+    images: [
+      { src: familyCourtyardImg, alt: 'The Family Courtyard Suite with crimson arch, dark timber wall shutters, iron bedframe, and woven cane armchair' },
+      { src: jaaliDuskImg, alt: 'Lantern-lit carved jaali parapet wall outside The Family Courtyard Suite' },
+    ],
     alt: 'Family Courtyard Suite at Patwa Haweli',
     desc: 'Carved hanging balconies, hidden timber storage, and views toward the central dining space.',
   },
