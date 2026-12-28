@@ -19,10 +19,10 @@ export default function Navbar({ onScrollTo }) {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 backdrop-blur-md border-b border-[#B89352]/30 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 border-b border-[#B89352]/30 ${
         scrolled
           ? 'bg-[#F8F4EE]/95 py-3.5 text-[#2B211E]'
-          : 'bg-[#2B211E]/80 py-4 text-[#F8F4EE]'
+          : 'bg-[#2B211E]/90 py-4 text-[#F8F4EE]'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-3 items-center">
