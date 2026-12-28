@@ -9,6 +9,8 @@ import woodenTotemImg from '../assets/IMG_9901.JPG'
 import chamber104Img from '../assets/IMG_9888.JPG'
 import twinArchesImg from '../assets/IMG_9885.JPG'
 import fortMuralImg from '../assets/IMG_9880.JPG'
+import redFanDaybedImg from '../assets/IMG_9895.JPG'
+import timberBeamSuiteImg from '../assets/IMG_9896.JPG'
 
 export const HERO_SLIDES = [
   {
@@ -85,6 +87,20 @@ export const HERO_SLIDES = [
     tabLabel: '13 — Mehrangarh Mural',
     image: fortMuralImg,
     alt: 'Mehrangarh Fort mural, woven cane chair, geometric jaali vents, and bamboo lamp light',
+    orientation: 'portrait',
+  },
+  {
+    id: '14',
+    tabLabel: '14 — Courtyard Daybed',
+    image: redFanDaybedImg,
+    alt: 'Courtyard daybed with geometric jaali vent and red ceremonial fan',
+    orientation: 'portrait',
+  },
+  {
+    id: '15',
+    tabLabel: '15 — Timber-Beamed Chamber',
+    image: timberBeamSuiteImg,
+    alt: 'Heritage chamber with exposed dark timber ceiling beams, carved corbels, and yellow bedding',
     orientation: 'portrait',
   },
 ]
