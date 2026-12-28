@@ -16,19 +16,50 @@ export default function Hero() {
       id="hero"
       className="relative w-full min-h-[100svh] h-[100svh] pt-24 sm:pt-28 overflow-hidden flex items-end bg-[#2B211E] text-[#F8F4EE]"
     >
+      {/* Background Ambient Layer: Softly Blurred & Scaled Active Slide */}
       {HERO_SLIDES.map((slide, idx) => (
         <img
-          key={slide.id}
+          key={`bg-${slide.id}`}
           src={slide.image}
-          alt={slide.alt}
-          className={`absolute inset-0 w-full h-full object-contain sm:object-cover transition-opacity duration-300 ${
-            idx === index ? 'opacity-100' : 'opacity-0'
+          alt=""
+          aria-hidden="true"
+          className={`pointer-events-none absolute inset-0 w-full h-full object-cover scale-110 blur-2xl saturate-125 brightness-75 transition-opacity duration-500 ${
+            idx === index ? 'opacity-75' : 'opacity-0'
           }`}
         />
       ))}
 
-      {/* Subtle Bottom-Only Gradient Scrim */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-[#2B211E]/75 via-[#2B211E]/25 to-transparent" />
+      {/* Soft Rust/Espresso Vignette Over Ambient Backdrop */}
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            'radial-gradient(circle at 50% 45%, rgba(107,45,26,0.18) 0%, rgba(43,33,30,0.55) 100%)',
+        }}
+      />
+
+      {/* Foreground Full-Image Layer with Feathered Vertical Edge Mask */}
+      <div className="pointer-events-none absolute inset-0 flex items-center justify-center pt-16 sm:pt-0">
+        {HERO_SLIDES.map((slide, idx) => (
+          <img
+            key={slide.id}
+            src={slide.image}
+            alt={slide.alt}
+            style={{
+              maskImage:
+                'linear-gradient(to bottom, transparent 0%, black 14%, black 86%, transparent 100%)',
+              WebkitMaskImage:
+                'linear-gradient(to bottom, transparent 0%, black 14%, black 86%, transparent 100%)',
+            }}
+            className={`absolute w-full max-h-[72svh] sm:max-h-none sm:h-full object-contain sm:object-cover transition-opacity duration-500 ${
+              idx === index ? 'opacity-100' : 'opacity-0'
+            }`}
+          />
+        ))}
+      </div>
+
+      {/* Subtle Bottom-Only Gradient Scrim for Text Legibility */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-[#2B211E]/80 via-[#2B211E]/30 to-transparent" />
 
       {/* Minimal Bottom-Left Editorial Text */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pb-12 md:pb-14">
