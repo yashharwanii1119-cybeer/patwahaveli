@@ -51,23 +51,27 @@ export const HERO_SLIDES = [
     tabLabel: '07 — Fort Night Terrace',
     image: fortTerraceNightImg,
     alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night',
+    orientation: 'portrait',
   },
   {
     id: '08',
     tabLabel: '08 — Jaali Parapet Dusk',
     image: jaaliDuskImg,
     alt: 'Lantern-lit carved jaali parapet wall and potted plants at dusk',
+    orientation: 'portrait',
   },
   {
     id: '09',
     tabLabel: '09 — Evening Canopy',
     image: canopyEveningImg,
     alt: 'Evening rooftop canopy, arched doorway with stained-glass fanlight, and courtyard steps',
+    orientation: 'portrait',
   },
   {
     id: '10',
     tabLabel: '10 — Bamboo Lantern Glow',
     image: bambooLampImg,
     alt: 'Woven bamboo pendant lamp casting warm radial light patterns across the ceiling',
+    orientation: 'portrait',
   },
 ]

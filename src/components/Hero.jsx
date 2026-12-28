@@ -23,31 +23,36 @@ export default function Hero() {
           src={slide.image}
           alt=""
           aria-hidden="true"
-          className={`pointer-events-none absolute inset-0 z-0 w-full h-full object-cover scale-105 blur-lg opacity-45 sm:hidden transition-opacity duration-350 ${
-            idx === index ? 'opacity-45' : 'opacity-0'
+          className={`pointer-events-none absolute inset-0 z-0 w-full h-full object-cover scale-105 blur-lg sm:hidden transition-opacity duration-350 ${
+            idx === index ? 'opacity-40' : 'opacity-0'
           }`}
         />
       ))}
 
-      {/* Crisp, Unblurred Foreground Photograph */}
-      <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center pt-16 sm:pt-0">
-        {HERO_SLIDES.map((slide, idx) => (
-          <img
-            key={slide.id}
-            src={slide.image}
-            alt={slide.alt}
-            className={`absolute w-full max-h-[72svh] sm:max-h-none sm:h-full object-contain sm:object-cover haweli-photo-glow transition-opacity duration-350 ${
-              idx === index ? 'opacity-100' : 'opacity-0'
-            }`}
-          />
-        ))}
+      {/* Foreground Photograph: 9:16 Portrait Stage on Mobile, Full-Bleed Cover on Desktop */}
+      <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center pt-20 pb-24 sm:pt-0 sm:pb-0">
+        {HERO_SLIDES.map((slide, idx) => {
+          const isPortrait = slide.orientation === 'portrait'
+          return (
+            <img
+              key={slide.id}
+              src={slide.image}
+              alt={slide.alt}
+              className={`absolute transition-opacity duration-350 haweli-photo-glow ${
+                isPortrait
+                  ? 'aspect-[9/16] max-h-[80svh] w-auto max-w-full mx-auto object-contain sm:aspect-auto sm:max-h-none sm:w-full sm:h-full sm:object-cover sm:object-center'
+                  : 'w-full max-h-[72svh] object-contain sm:max-h-none sm:h-full sm:object-cover sm:object-center'
+              } ${idx === index ? 'opacity-100' : 'opacity-0'}`}
+            />
+          )
+        })}
       </div>
 
-      {/* Subtle Warm Sandstone-to-Espresso Scrim */}
-      <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-[#2B211E]/60 via-transparent to-[#2B211E]/25" />
+      {/* Dedicated Bottom Gradient Fade */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-52 bg-gradient-to-t from-[#2B211E]/75 via-[#2B211E]/25 to-transparent" />
 
       {/* Minimal Bottom-Left Editorial Text */}
-      <div className="relative z-30 w-full max-w-7xl mx-auto px-6 md:px-12 pb-12 md:pb-14">
+      <div className="relative z-30 w-full max-w-7xl mx-auto px-6 md:px-12 pb-10 md:pb-14">
         <p className="text-[11px] uppercase tracking-[0.26em] text-[#F8F4EE]/90 mb-2">
           Jodhpur • Walled City
         </p>
@@ -55,7 +60,7 @@ export default function Hero() {
           Patwa Haweli
         </h1>
         <p className="mt-2.5 text-sm sm:text-base text-[#F8F4EE]/90 font-light">
-          Seven-room heritage sanctuary.
+          Ten-room heritage sanctuary.
         </p>
       </div>
     </section>
