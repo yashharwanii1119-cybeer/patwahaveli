@@ -43,7 +43,6 @@ export const ROOMS = [
     image: redArchSanctuaryImg,
     images: [
       { src: redArchSanctuaryImg, alt: 'The Red-Trimmed Arch Sanctuary with dark timber beamed ceiling, red-trimmed windows, and teal floral bedding' },
-      { src: chamberRedArch, alt: 'Carved terracotta archway and brass vessel niches inside The Red-Trimmed Arch Sanctuary' },
     ],
     alt: 'Red-Trimmed Arch Sanctuary at Patwa Haweli',
     desc: 'Carved terracotta archway, sheer saffron curtains, and recessed black wooden shutters.',
