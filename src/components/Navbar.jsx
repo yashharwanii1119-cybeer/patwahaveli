@@ -92,9 +92,7 @@ export default function Navbar({ onScrollTo }) {
             Location
           </a>
           <a
-            href={buildWhatsAppBookingUrl('General Stay Inquiry')}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#/book"
             className="px-4 py-2 bg-[#9E472A] text-[#F8F4EE] text-[11px] uppercase tracking-[0.22em] hover:bg-[#6B2D1A] transition-colors"
           >
             Reserve

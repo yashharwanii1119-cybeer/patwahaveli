@@ -1,0 +1,87 @@
+import deluxeSuiteImg from '../assets/deluxe-suite.jpg'
+import familySuiteImg from '../assets/family-suite.jpg'
+import chamberRedArch from '../assets/chamber-red-arch.png'
+import chamberFive from '../assets/chamber-five.png'
+import courtImg from '../assets/court-1.jpg'
+import courtTwoImg from '../assets/court-2.jpg'
+import terraceImg from '../assets/terrace.jpg'
+
+export const ROOMS = [
+  {
+    id: 'chamber-01',
+    num: '01',
+    name: 'The Deluxe Heritage Suite',
+    theme: 'Rajasthani Crimson • Box Wooden Ceiling',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹14,500',
+    image: deluxeSuiteImg,
+    alt: 'Deluxe Heritage Suite at Patwa Haweli',
+    desc: 'Hand-dyed Rajasthani fabrics, turban-woven curtains, and coloured glass ventilators.',
+  },
+  {
+    id: 'chamber-02',
+    num: '02',
+    name: 'The Family Courtyard Suite',
+    theme: 'Saffron & Teak • Carved Jharokha',
+    specs: '4 Guests • En-suite Bath • AC',
+    tariff: '₹16,500',
+    image: familySuiteImg,
+    alt: 'Family Courtyard Suite at Patwa Haweli',
+    desc: 'Carved hanging balconies, hidden timber storage, and views toward the central dining space.',
+  },
+  {
+    id: 'chamber-03',
+    num: '03',
+    name: 'The Red-Trimmed Arch Sanctuary',
+    theme: 'Terracotta Arch • Brass Vessel Niches',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹14,500',
+    image: chamberRedArch,
+    alt: 'Red-Trimmed Arch Sanctuary at Patwa Haweli',
+    desc: 'Carved terracotta archway, sheer saffron curtains, and recessed black wooden shutters.',
+  },
+  {
+    id: 'chamber-04',
+    num: '04',
+    name: 'The Noarah Courtyard Chamber',
+    theme: 'Lime-Wash Ivory • Voile Drapes',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹13,000',
+    image: courtImg,
+    alt: 'Noarah Courtyard Chamber at Patwa Haweli',
+    desc: 'Opens directly onto the central noarah courtyard with hanging bamboo lights and antique brass.',
+  },
+  {
+    id: 'chamber-05',
+    num: '05',
+    name: 'Chamber Five — The Darwaza Room',
+    theme: 'Marigold Yellow • Studded Antique Door',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹12,500',
+    image: chamberFive,
+    alt: 'Chamber Five at Patwa Haweli',
+    desc: 'Behind a heavy studded antique wooden doorway marked with a brass numeral 5.',
+  },
+  {
+    id: 'chamber-06',
+    num: '06',
+    name: 'The Brass Artefact Alcove',
+    theme: 'Indigo & Ochre • Hand-Painted Walls',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹12,000',
+    image: courtTwoImg,
+    alt: 'Brass Artefact Alcove at Patwa Haweli',
+    desc: 'Quiet ground-level chamber with Rajasthani wall paintings and heirloom brass decoratives.',
+  },
+  {
+    id: 'chamber-07',
+    num: '07',
+    name: 'The Chhatri Terrace Chamber',
+    theme: 'Sandstone Ochre • Rooftop Access',
+    specs: '2 Guests • En-suite Bath • AC',
+    tariff: '₹15,500',
+    image: terraceImg,
+    alt: 'Chhatri Terrace Chamber at Patwa Haweli',
+    desc: 'Upper-floor sanctuary with direct access to the Al-Fresco rooftop dining terrace.',
+  },
+]
