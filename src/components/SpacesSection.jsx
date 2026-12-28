@@ -1,9 +1,8 @@
-import courtImg from '../assets/court-1.jpg'
 import courtTwoImg from '../assets/court-2.jpg'
-import entranceImg from '../assets/entrance.jpg'
 import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
+import canopyEveningImg from '../assets/IMG_9874.JPG'
 
 export default function SpacesSection() {
   return (
@@ -29,8 +28,8 @@ export default function SpacesSection() {
 
           <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
             <img
-              src={courtImg}
-              alt="Central courtyard at Patwa Haweli with voile curtains and bamboo lighting"
+              src={fortTerraceNightImg}
+              alt="Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night"
               className="w-full aspect-[16/10] object-cover haweli-photo-glow"
             />
           </div>
@@ -39,8 +38,8 @@ export default function SpacesSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
-              src={entranceImg}
-              alt="Illuminated narrow tunnel entrance of Patwa Haweli"
+              src={canopyEveningImg}
+              alt="Evening rooftop canopy and courtyard steps at Patwa Haweli"
               className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>

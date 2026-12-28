@@ -1,22 +1,22 @@
-import deluxeSuiteImg from '../assets/deluxe-suite.jpg'
 import familySuiteImg from '../assets/family-suite.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
-import courtImg from '../assets/court-1.jpg'
 import courtTwoImg from '../assets/court-2.jpg'
 import terraceImg from '../assets/terrace.jpg'
+import fortTerraceNightImg from '../assets/IMG_9840.JPG'
+import bambooLampImg from '../assets/IMG_9890.JPG'
 
 export const ROOMS = [
   {
     id: 'chamber-01',
     num: '01',
-    name: 'The Deluxe Heritage Suite',
-    theme: 'Rajasthani Crimson • Box Wooden Ceiling',
+    name: 'The Bamboo Lantern Suite',
+    theme: 'Rajasthani Crimson • Woven Bamboo Glow',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹14,500',
-    image: deluxeSuiteImg,
-    alt: 'Deluxe Heritage Suite at Patwa Haweli',
-    desc: 'Hand-dyed Rajasthani fabrics, turban-woven curtains, and coloured glass ventilators.',
+    image: bambooLampImg,
+    alt: 'Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli',
+    desc: 'Warm woven bamboo lighting, hand-dyed Rajasthani fabrics, and coloured glass ventilators.',
   },
   {
     id: 'chamber-02',
@@ -43,13 +43,13 @@ export const ROOMS = [
   {
     id: 'chamber-04',
     num: '04',
-    name: 'The Noarah Courtyard Chamber',
-    theme: 'Lime-Wash Ivory • Voile Drapes',
+    name: 'The Fort View Terrace Suite',
+    theme: 'Mehrangarh Horizon • Evening Seating',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹13,000',
-    image: courtImg,
-    alt: 'Noarah Courtyard Chamber at Patwa Haweli',
-    desc: 'Opens directly onto the central noarah courtyard with hanging bamboo lights and antique brass.',
+    tariff: '₹15,000',
+    image: fortTerraceNightImg,
+    alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night',
+    desc: 'Direct access to the evening rooftop terrace overlooking illuminated Mehrangarh Fort.',
   },
   {
     id: 'chamber-05',

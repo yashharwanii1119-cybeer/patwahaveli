@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import deluxeSuiteImg from '../assets/deluxe-suite.jpg'
 import familySuiteImg from '../assets/family-suite.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
+import bambooLampImg from '../assets/IMG_9890.JPG'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -14,7 +14,7 @@ const CHAMBERS = [
     num: '01',
     name: 'The Deluxe Heritage Suite',
     subtitle: 'Hand-Dyed Fabrics • Box Wooden Ceiling',
-    image: deluxeSuiteImg,
+    image: bambooLampImg,
     alt: 'Deluxe Suite at Patwa Haweli with traditional Rajasthani textiles and carved niches',
     desc: 'Themed in warm Rajasthani hues with turban-woven curtains, box wooden ceilings, and coloured glass ventilators casting dynamic light patterns.',
     tariff: '₹14,500',
