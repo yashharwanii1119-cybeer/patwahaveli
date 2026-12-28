@@ -1,9 +1,9 @@
-import familySuiteImg from '../assets/family-suite.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import courtTwoImg from '../assets/court-2.jpg'
 import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
+import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import bambooLampImg from '../assets/IMG_9890.JPG'
 
 export const ROOMS = [
@@ -25,7 +25,7 @@ export const ROOMS = [
     theme: 'Saffron & Teak • Carved Jharokha',
     specs: '4 Guests • En-suite Bath • AC',
     tariff: '₹16,500',
-    image: familySuiteImg,
+    image: jaaliDuskImg,
     alt: 'Family Courtyard Suite at Patwa Haweli',
     desc: 'Carved hanging balconies, hidden timber storage, and views toward the central dining space.',
   },

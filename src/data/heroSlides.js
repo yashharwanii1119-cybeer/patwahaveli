@@ -1,6 +1,5 @@
 import facadeImg from '../assets/facade-jharokha.jpg'
 import terraceImg from '../assets/terrace.jpg'
-import familyImg from '../assets/family-suite.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
@@ -21,13 +20,7 @@ export const HERO_SLIDES = [
   },
   {
     id: '03',
-    tabLabel: '03 — Family Suite',
-    image: familyImg,
-    alt: 'Family Suite with carved hanging balconies and wooden ceilings',
-  },
-  {
-    id: '04',
-    tabLabel: '04 — Fort Night Terrace',
+    tabLabel: '03 — Fort Night Terrace',
     image: fortTerraceNightImg,
     alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night',
     orientation: 'portrait',

@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import familySuiteImg from '../assets/family-suite.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import bambooLampImg from '../assets/IMG_9890.JPG'
+import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -23,7 +23,7 @@ const CHAMBERS = [
     num: '02',
     name: 'The Family Courtyard Suite',
     subtitle: 'Carved Jharokha • Hidden Timber Storage',
-    image: familySuiteImg,
+    image: jaaliDuskImg,
     alt: 'Family Suite at Patwa Haweli with carved hanging balconies and ancestral wooden details',
     desc: 'Spacious family chamber featuring carved hanging balconies, antique brass artefacts, and direct views toward the open central dining space.',
     tariff: '₹16,500',
