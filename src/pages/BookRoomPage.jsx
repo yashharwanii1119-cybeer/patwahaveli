@@ -1,23 +1,43 @@
-import { useState, useEffect } from 'react'
-import { ArrowLeft, Calendar, Users } from 'lucide-react'
+import { useState, useEffect, useRef } from 'react'
+import { ArrowLeft, Calendar, Users, ChevronLeft, ChevronRight } from 'lucide-react'
 import { ROOMS } from '../data/rooms'
 import { AGODA_INFO } from '../data/agodaInfo'
 import { buildWhatsAppBookingUrl } from '../config/contact'
 
 export default function BookRoomPage({ initialRoomId, onBackHome }) {
   const [selectedId, setSelectedId] = useState(initialRoomId || ROOMS[0].id)
+  const [slideIdx, setSlideIdx] = useState(0)
   const [checkIn, setCheckIn] = useState('')
   const [checkOut, setCheckOut] = useState('')
   const [guests, setGuests] = useState('2')
   const [requests, setRequests] = useState('')
+  const touchStartX = useRef(null)
 
   useEffect(() => {
     if (initialRoomId && ROOMS.some((r) => r.id === initialRoomId)) {
       setSelectedId(initialRoomId)
+      setSlideIdx(0)
     }
   }, [initialRoomId])
 
   const room = ROOMS.find((r) => r.id === selectedId) || ROOMS[0]
+  const gallery = room.images?.length ? room.images : [{ src: room.image, alt: room.alt }]
+  const activeSlide = gallery[slideIdx] || gallery[0]
+
+  const prevSlide = () => setSlideIdx((i) => (i === 0 ? gallery.length - 1 : i - 1))
+  const nextSlide = () => setSlideIdx((i) => (i === gallery.length - 1 ? 0 : i + 1))
+
+  const handleTouchStart = (e) => {
+    touchStartX.current = e.touches[0].clientX
+  }
+
+  const handleTouchEnd = (e) => {
+    if (touchStartX.current === null || gallery.length <= 1) return
+    const delta = e.changedTouches[0].clientX - touchStartX.current
+    if (delta > 40) prevSlide()
+    if (delta < -40) nextSlide()
+    touchStartX.current = null
+  }
 
   const buildBookingHref = () => {
     const details = [
@@ -45,10 +65,53 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
         </button>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          {/* Left: Selected Room Preview & Room Switcher */}
+          {/* Left: Slideable Room Gallery & Room Switcher */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="overflow-hidden bg-[#EFE8DE] border border-[#6B2D1A]/14">
-              <img src={room.image} alt={room.alt} className="w-full aspect-[4/3] object-cover" />
+            <div
+              onTouchStart={handleTouchStart}
+              onTouchEnd={handleTouchEnd}
+              className="relative overflow-hidden bg-[#EFE8DE] border border-[#6B2D1A]/14 select-none"
+            >
+              <img
+                src={activeSlide.src}
+                alt={activeSlide.alt}
+                className="w-full aspect-[4/3] object-cover object-center haweli-photo-glow"
+              />
+
+              {gallery.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={prevSlide}
+                    aria-label="Previous room photo"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 p-2 bg-[#F8F4EE]/90 text-[#6B2D1A] border border-[#6B2D1A]/20 hover:bg-[#9E472A] hover:text-[#F8F4EE] transition-colors cursor-pointer"
+                  >
+                    <ChevronLeft size={16} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={nextSlide}
+                    aria-label="Next room photo"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 p-2 bg-[#F8F4EE]/90 text-[#6B2D1A] border border-[#6B2D1A]/20 hover:bg-[#9E472A] hover:text-[#F8F4EE] transition-colors cursor-pointer"
+                  >
+                    <ChevronRight size={16} />
+                  </button>
+
+                  <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-2 bg-[#2B211E]/70 px-3 py-1.5 rounded-full">
+                    {gallery.map((_, i) => (
+                      <button
+                        key={i}
+                        type="button"
+                        aria-label={`View photo ${i + 1}`}
+                        onClick={() => setSlideIdx(i)}
+                        className={`h-1.5 rounded-full transition-all cursor-pointer ${
+                          i === slideIdx ? 'w-5 bg-[#B89352]' : 'w-1.5 bg-[#F8F4EE]/60'
+                        }`}
+                      />
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
 
             <div>
@@ -69,7 +132,10 @@ export default function BookRoomPage({ initialRoomId, onBackHome }) {
                   <button
                     key={r.id}
                     type="button"
-                    onClick={() => setSelectedId(r.id)}
+                    onClick={() => {
+                      setSelectedId(r.id)
+                      setSlideIdx(0)
+                    }}
                     className={`px-3 py-1.5 text-xs border transition-colors cursor-pointer ${
                       r.id === room.id
                         ? 'bg-[#9E472A] text-[#F8F4EE] border-[#9E472A]'

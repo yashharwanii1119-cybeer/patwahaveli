@@ -5,6 +5,7 @@ import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import chamberOneImg from '../assets/IMG_9902.JPG'
+import chamberOneLoungeImg from '../assets/IMG_9904.JPG'
 
 export const ROOMS = [
   {
@@ -15,6 +16,10 @@ export const ROOMS = [
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹14,500',
     image: chamberOneImg,
+    images: [
+      { src: chamberOneImg, alt: 'The Bamboo Lantern Suite with crimson arch, woven bamboo pendant, dark shutters, and bed' },
+      { src: chamberOneLoungeImg, alt: 'The Bamboo Lantern Suite sitting and dining room with cane lounge chairs and dark timber shutters' },
+    ],
     alt: 'The Bamboo Lantern Suite with crimson arch, woven bamboo pendant, dark shutters, and bed at Patwa Haweli',
     desc: 'Warm woven bamboo lighting, hand-dyed Rajasthani fabrics, and coloured glass ventilators.',
   },
