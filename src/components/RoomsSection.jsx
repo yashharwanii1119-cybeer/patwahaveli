@@ -27,7 +27,7 @@ export default function RoomsSection({ onBookRoom }) {
                   <img
                     src={room.image}
                     alt={room.alt}
-                    className="w-full aspect-[4/3] object-cover haweli-photo-glow transition-transform duration-700 hover:scale-[1.03]"
+                    className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow transition-transform duration-700 hover:scale-[1.03]"
                   />
                 </div>
                 <div className="p-6">

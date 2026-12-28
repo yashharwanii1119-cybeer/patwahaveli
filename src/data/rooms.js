@@ -4,7 +4,7 @@ import canopyEveningImg from '../assets/IMG_9874.JPG'
 import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
-import bambooLampImg from '../assets/IMG_9890.JPG'
+import chamberOneImg from '../assets/IMG_9902.JPG'
 
 export const ROOMS = [
   {
@@ -14,8 +14,8 @@ export const ROOMS = [
     theme: 'Rajasthani Crimson • Woven Bamboo Glow',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹14,500',
-    image: bambooLampImg,
-    alt: 'Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli',
+    image: chamberOneImg,
+    alt: 'The Bamboo Lantern Suite with crimson arch, woven bamboo pendant, dark shutters, and bed at Patwa Haweli',
     desc: 'Warm woven bamboo lighting, hand-dyed Rajasthani fabrics, and coloured glass ventilators.',
   },
   {
