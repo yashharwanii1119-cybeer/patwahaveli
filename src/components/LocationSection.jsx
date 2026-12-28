@@ -19,7 +19,7 @@ export default function LocationSection() {
             In the Old Walled City of <span className="italic">Jodhpur</span>
           </h2>
           <p className="mt-5 text-[#2B211E]/80 leading-[1.8] max-w-lg">
-            Tucked beside Toorji Ka Jhalra in the historic Makrana Mohalla quarter, Patwa Haveli is
+            Tucked beside Toorji Ka Jhalra in the historic Makrana Mohalla quarter, Patwa Haweli is
             a short walk from Jodhpur’s stepwells, spice bazaars, and Mehrangarh Fort.
           </p>
 

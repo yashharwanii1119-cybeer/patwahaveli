@@ -15,7 +15,7 @@ export default function SpacesSection() {
             Light, Lime &amp; <span className="italic">Quiet Corners</span>
           </h2>
           <p className="mt-6 text-[#2B211E]/80 leading-[1.8]">
-            Sunlit lime-washed corridors connect the haveli’s seven chambers—framed by antique wooden
+            Sunlit lime-washed corridors connect the Haweli’s seven chambers—framed by antique wooden
             doorways, red arched cutout transoms, handcrafted terracotta sculptures, and warm afternoon shadows.
           </p>
         </div>
@@ -23,7 +23,7 @@ export default function SpacesSection() {
         <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
           <img
             src={facadeImg}
-            alt="Carved red sandstone jharokha facade of Patwa Haveli in Jodhpur"
+            alt="Carved red sandstone jharokha facade of Patwa Haweli in Jodhpur"
             className="w-full aspect-[16/10] object-cover"
           />
         </div>

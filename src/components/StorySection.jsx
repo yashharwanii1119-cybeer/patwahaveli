@@ -48,7 +48,7 @@ export default function StorySection() {
             Carved in red sandstone, shaped by <span className="italic">stillness.</span>
           </h2>
           <p className="mt-6 text-[#2B211E]/85 leading-[1.8] max-w-2xl">
-            Built in the 19th century within Jodhpur’s historic walled city, Patwa Haveli preserves the quiet
+            Built in the 19th century within Jodhpur’s historic walled city, Patwa Haweli preserves the quiet
             rhythm of ancestral Marwari living. Hand-carved Chhitar sandstone jharokhas filter the desert sun,
             while original wooden roofs and lime-washed walls keep every chamber naturally cool and serene.
           </p>

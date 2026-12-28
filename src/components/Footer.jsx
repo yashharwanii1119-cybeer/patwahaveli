@@ -5,8 +5,8 @@ export default function Footer() {
     <footer className="w-full bg-[#6B2D1A] text-[#F8F4EE] py-20 px-6 md:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-[#F8F4EE]/15">
         <div className="md:col-span-5">
-          <p className="font-serif text-2xl tracking-[0.22em] uppercase">Patwa Haveli</p>
-          <p className="text-xs text-[#F8F4EE]/75 mt-2">www.patwahavelijodhpur.com</p>
+          <p className="font-serif text-2xl tracking-[0.22em] uppercase">Patwa Haweli</p>
+          <p className="text-xs text-[#F8F4EE]/75 mt-2">www.patwaHawelijodhpur.com</p>
           <p className="text-sm text-[#F8F4EE]/80 mt-4 leading-relaxed max-w-sm">
             Near Toorji Ka Jhalra, Makrana Mohalla, Old Walled City, Jodhpur, Rajasthan 342001
           </p>
@@ -42,7 +42,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#F8F4EE]/65">
-        <span>© {new Date().getFullYear()} Patwa Haveli, Jodhpur. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} Patwa Haweli, Jodhpur. All rights reserved.</span>
         <span className="uppercase tracking-[0.2em] text-[10px]">Managed by VECTORA</span>
       </div>
     </footer>

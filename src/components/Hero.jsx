@@ -14,14 +14,14 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative w-full h-[100svh] min-h-[660px] overflow-hidden flex items-end bg-[#2B211E] text-[#F8F4EE]"
+      className="relative w-full min-h-[100svh] h-[100svh] pt-24 sm:pt-28 overflow-hidden flex items-end bg-[#2B211E] text-[#F8F4EE]"
     >
       {HERO_SLIDES.map((slide, idx) => (
         <img
           key={slide.id}
           src={slide.image}
           alt={slide.alt}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${
+          className={`absolute inset-0 w-full h-full object-contain sm:object-cover transition-opacity duration-300 ${
             idx === index ? 'opacity-100' : 'opacity-0'
           }`}
         />
@@ -36,7 +36,7 @@ export default function Hero() {
           Jodhpur • Walled City
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-light tracking-wide leading-none">
-          Patwa Haveli
+          Patwa Haweli
         </h1>
         <p className="mt-2.5 text-sm sm:text-base text-[#F8F4EE]/85 font-light">
           Seven-room heritage sanctuary.

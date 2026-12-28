@@ -7,12 +7,12 @@ import { buildWhatsAppBookingUrl } from '../config/contact'
 
 const SLIDES = [
   {
-    category: 'The Haveli',
+    category: 'The Haweli',
     title: 'Carved Red Sandstone Facade',
     subtitle: '19th-Century Chhitar Jharokhas',
     desc: 'Hand-carved jharokhas filter the Jodhpur desert sun while original wooden roofs keep the chambers naturally cool.',
     image: facadeImg,
-    alt: 'Carved red sandstone jharokha facade of Patwa Haveli',
+    alt: 'Carved red sandstone jharokha facade of Patwa Haweli',
   },
   {
     category: 'Chamber 01',
@@ -20,7 +20,7 @@ const SLIDES = [
     subtitle: 'Brass Vessel Niches • ₹14,500 / Night',
     desc: 'Framed by a carved terracotta archway and sheer saffron-red curtains with recessed black wooden shutters.',
     image: chamberRedArch,
-    alt: 'Red-trimmed arched sanctuary suite at Patwa Haveli',
+    alt: 'Red-trimmed arched sanctuary suite at Patwa Haweli',
     chamberName: 'The Red-Trimmed Arch Sanctuary',
     tariff: '₹14,500',
   },
@@ -67,7 +67,7 @@ export default function EditorialShowcase() {
               Editorial Monograph
             </p>
             <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#6B2D1A]">
-              Explore the <span className="italic">Haveli</span>
+              Explore the <span className="italic">Haweli</span>
             </h2>
           </div>
 

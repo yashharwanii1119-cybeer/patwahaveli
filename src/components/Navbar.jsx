@@ -34,7 +34,7 @@ export default function Navbar({ onScrollTo }) {
             onClick={(e) => handleLink(e, '#story')}
             className="text-[11px] uppercase tracking-[0.22em] hover:opacity-70 transition-opacity"
           >
-            The Haveli
+            The Haweli
           </a>
           <a
             href="#chambers"
@@ -71,7 +71,7 @@ export default function Navbar({ onScrollTo }) {
           className="text-center justify-self-center"
         >
           <span className="font-serif text-lg md:text-xl tracking-[0.24em] uppercase block leading-none">
-            Patwa Haveli
+            Patwa Haweli
           </span>
           <span
             className={`text-[9px] uppercase tracking-[0.3em] block mt-1 ${
@@ -106,7 +106,7 @@ export default function Navbar({ onScrollTo }) {
       {mobileOpen && (
         <div className="md:hidden bg-[#F8F4EE] text-[#2B211E] border-b border-[#6B2D1A]/14 px-6 py-6 flex flex-col gap-4 mt-3">
           <a href="#story" onClick={(e) => handleLink(e, '#story')} className="text-[11px] uppercase tracking-[0.22em] py-1 border-b border-[#6B2D1A]/10">
-            The Haveli
+            The Haweli
           </a>
           <a href="#chambers" onClick={(e) => handleLink(e, '#chambers')} className="text-[11px] uppercase tracking-[0.22em] py-1 border-b border-[#6B2D1A]/10">
             Chambers
