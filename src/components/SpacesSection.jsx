@@ -1,4 +1,3 @@
-import courtTwoImg from '../assets/court-2.jpg'
 import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
@@ -45,8 +44,8 @@ export default function SpacesSection() {
           </div>
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
-              src={courtTwoImg}
-              alt="Courtyard arches and brass artefacts at Patwa Haweli"
+              src={terraceImg}
+              alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
               className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>

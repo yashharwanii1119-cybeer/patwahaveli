@@ -1,6 +1,6 @@
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
-import courtTwoImg from '../assets/court-2.jpg'
+import canopyEveningImg from '../assets/IMG_9874.JPG'
 import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
@@ -69,7 +69,7 @@ export const ROOMS = [
     theme: 'Indigo & Ochre • Hand-Painted Walls',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹12,000',
-    image: courtTwoImg,
+    image: canopyEveningImg,
     alt: 'Brass Artefact Alcove at Patwa Haweli',
     desc: 'Quiet ground-level chamber with Rajasthani wall paintings and heirloom brass decoratives.',
   },
