@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import deluxeSuiteImg from '../assets/deluxe-suite.jpg'
+import familySuiteImg from '../assets/family-suite.jpg'
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import { buildWhatsAppBookingUrl } from '../config/contact'
@@ -10,6 +12,24 @@ gsap.registerPlugin(ScrollTrigger)
 const CHAMBERS = [
   {
     num: '01',
+    name: 'The Deluxe Heritage Suite',
+    subtitle: 'Hand-Dyed Fabrics • Box Wooden Ceiling',
+    image: deluxeSuiteImg,
+    alt: 'Deluxe Suite at Patwa Haweli with traditional Rajasthani textiles and carved niches',
+    desc: 'Themed in warm Rajasthani hues with turban-woven curtains, box wooden ceilings, and coloured glass ventilators casting dynamic light patterns.',
+    tariff: '₹14,500',
+  },
+  {
+    num: '02',
+    name: 'The Family Courtyard Suite',
+    subtitle: 'Carved Jharokha • Hidden Timber Storage',
+    image: familySuiteImg,
+    alt: 'Family Suite at Patwa Haweli with carved hanging balconies and ancestral wooden details',
+    desc: 'Spacious family chamber featuring carved hanging balconies, antique brass artefacts, and direct views toward the open central dining space.',
+    tariff: '₹16,500',
+  },
+  {
+    num: '03',
     name: 'The Red-Trimmed Arch Sanctuary',
     subtitle: 'Brass Vessel Niches • Wooden Shutters',
     image: chamberRedArch,
@@ -67,7 +87,7 @@ export default function ChambersSection() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-20 max-w-2xl">
           <p className="text-[11px] uppercase tracking-[0.22em] text-[#B85A3A] mb-3">
-            The 7-Room Collection
+            The 10-Room Collection
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl font-light text-[#6B2D1A]">
             Intimate <span className="italic">Chambers</span>

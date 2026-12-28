@@ -1,10 +1,10 @@
 import { MapPin, ExternalLink } from 'lucide-react'
 
 const PROXIMITY = [
-  { place: 'Toorji Ka Jhalra (Stepwell)', time: '2 min walk' },
+  { place: 'Pungalpada & Sarafon Ki Pole', time: 'Immediate locality' },
   { place: 'Ghanta Ghar & Sardar Market', time: '5 min walk' },
-  { place: 'Navchokiya Blue Lanes', time: '8 min walk' },
   { place: 'Mehrangarh Fort', time: '12 min walk' },
+  { place: 'Umaid Bhawan Palace', time: '15 min drive' },
 ]
 
 export default function LocationSection() {
@@ -19,13 +19,13 @@ export default function LocationSection() {
             In the Old Walled City of <span className="italic">Jodhpur</span>
           </h2>
           <p className="mt-5 text-[#2B211E]/80 leading-[1.8] max-w-lg">
-            Tucked beside Toorji Ka Jhalra in the historic Makrana Mohalla quarter, Patwa Haweli is
-            a short walk from Jodhpur’s stepwells, spice bazaars, and Mehrangarh Fort.
+            Tucked beside Pungalpada and Sarafon Ki Pole inside Jodhpur’s historic six-gate walled city,
+            Patwa Haweli offers views of Mehrangarh Fort and Umaid Bhawan Palace.
           </p>
 
           <div className="mt-8">
             <a
-              href="https://maps.google.com/?q=Toorji+Ka+Jhalra+Jodhpur"
+              href="https://maps.google.com/?q=Pungalpada+Jodhpur"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[#9E472A] pb-1 border-b border-[#9E472A] hover:text-[#6B2D1A] transition-colors"

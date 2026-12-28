@@ -1,4 +1,7 @@
-import facadeImg from '../assets/facade-jharokha.jpg'
+import courtImg from '../assets/court-1.jpg'
+import courtTwoImg from '../assets/court-2.jpg'
+import entranceImg from '../assets/entrance.jpg'
+import terraceImg from '../assets/terrace.jpg'
 
 export default function SpacesSection() {
   return (
@@ -6,26 +9,53 @@ export default function SpacesSection() {
       id="spaces"
       className="w-full py-28 px-6 md:px-12 bg-[#F8F4EE] text-[#2B211E] border-b border-[#6B2D1A]/14"
     >
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div className="lg:col-span-5">
-          <p className="text-[11px] uppercase tracking-[0.22em] text-[#B85A3A] mb-3">
-            Spaces &amp; Courtyards
-          </p>
-          <h2 className="font-serif text-4xl sm:text-5xl font-light text-[#6B2D1A] leading-tight">
-            Light, Lime &amp; <span className="italic">Quiet Corners</span>
-          </h2>
-          <p className="mt-6 text-[#2B211E]/80 leading-[1.8]">
-            Sunlit lime-washed corridors connect the Haweli’s seven chambers—framed by antique wooden
-            doorways, red arched cutout transoms, handcrafted terracotta sculptures, and warm afternoon shadows.
-          </p>
+      <div className="max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-14">
+          <div className="lg:col-span-5">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-[#B85A3A] mb-3">
+              Spaces &amp; Courtyards
+            </p>
+            <h2 className="font-serif text-4xl sm:text-5xl font-light text-[#6B2D1A] leading-tight">
+              Noarah Courtyard &amp; <span className="italic">Al-Fresco Terraces</span>
+            </h2>
+            <p className="mt-6 text-[#2B211E]/80 leading-[1.8]">
+              An illuminated tunnel entrance opens into the central <em>noarah</em> courtyard—dressed
+              with sheer voile curtains, hanging bamboo lights, handmade colourful durries, and antique
+              brass artefacts—ascending to two thermal-insulated rooftop terraces for Al-Fresco dining.
+            </p>
+          </div>
+
+          <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={courtImg}
+              alt="Central courtyard at Patwa Haweli with voile curtains and bamboo lighting"
+              className="w-full aspect-[16/10] object-cover"
+            />
+          </div>
         </div>
 
-        <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
-          <img
-            src={facadeImg}
-            alt="Carved red sandstone jharokha facade of Patwa Haweli in Jodhpur"
-            className="w-full aspect-[16/10] object-cover"
-          />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={entranceImg}
+              alt="Illuminated narrow tunnel entrance of Patwa Haweli"
+              className="w-full aspect-[4/3] object-cover"
+            />
+          </div>
+          <div className="overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={courtTwoImg}
+              alt="Courtyard arches and brass artefacts at Patwa Haweli"
+              className="w-full aspect-[4/3] object-cover"
+            />
+          </div>
+          <div className="overflow-hidden bg-[#EFE8DE]">
+            <img
+              src={terraceImg}
+              alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
+              className="w-full aspect-[4/3] object-cover"
+            />
+          </div>
         </div>
       </div>
     </section>
