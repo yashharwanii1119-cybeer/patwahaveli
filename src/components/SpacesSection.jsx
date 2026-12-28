@@ -29,7 +29,7 @@ export default function SpacesSection() {
             <img
               src={courtImg}
               alt="Central courtyard at Patwa Haweli with voile curtains and bamboo lighting"
-              className="w-full aspect-[16/10] object-cover"
+              className="w-full aspect-[16/10] object-cover haweli-photo-glow"
             />
           </div>
         </div>
@@ -39,21 +39,21 @@ export default function SpacesSection() {
             <img
               src={entranceImg}
               alt="Illuminated narrow tunnel entrance of Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover"
+              className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
               src={courtTwoImg}
               alt="Courtyard arches and brass artefacts at Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover"
+              className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
               src={terraceImg}
               alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover"
+              className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
         </div>

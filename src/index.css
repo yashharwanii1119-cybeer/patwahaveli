@@ -35,6 +35,10 @@
   border-color: rgba(107, 45, 26, 0.14);
 }
 
+.haweli-photo-glow {
+  filter: brightness(1.03) contrast(1.05) saturate(1.08);
+}
+
 ::-webkit-scrollbar {
   width: 5px;
 }
