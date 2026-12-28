@@ -1,5 +1,4 @@
 import facadeImg from '../assets/facade-jharokha.jpg'
-import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
@@ -14,13 +13,7 @@ export const HERO_SLIDES = [
   },
   {
     id: '02',
-    tabLabel: '02 — Rooftop Terrace',
-    image: terraceImg,
-    alt: 'Al-Fresco rooftop dining terrace overlooking Old Jodhpur',
-  },
-  {
-    id: '03',
-    tabLabel: '03 — Fort Night Terrace',
+    tabLabel: '02 — Fort Night Terrace',
     image: fortTerraceNightImg,
     alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night',
     orientation: 'portrait',

@@ -1,7 +1,6 @@
 import chamberRedArch from '../assets/chamber-red-arch.png'
 import chamberFive from '../assets/chamber-five.png'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
-import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import chamberOneImg from '../assets/IMG_9902.JPG'
 import chamberOneLoungeImg from '../assets/IMG_9904.JPG'
@@ -90,7 +89,7 @@ export const ROOMS = [
     theme: 'Sandstone Ochre • Rooftop Access',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹15,500',
-    image: terraceImg,
+    image: fortTerraceNightImg,
     alt: 'Chhatri Terrace Chamber at Patwa Haweli',
     desc: 'Upper-floor sanctuary with direct access to the Al-Fresco rooftop dining terrace.',
   },

@@ -1,7 +1,7 @@
-import terraceImg from '../assets/terrace.jpg'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
+import bambooLampImg from '../assets/IMG_9890.JPG'
 
 export default function SpacesSection() {
   return (
@@ -44,15 +44,15 @@ export default function SpacesSection() {
           </div>
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
-              src={terraceImg}
-              alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
+              src={bambooLampImg}
+              alt="Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli"
               className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
           <div className="overflow-hidden bg-[#EFE8DE]">
             <img
-              src={terraceImg}
-              alt="Rooftop Al-Fresco dining terrace at Patwa Haweli"
+              src={bambooLampImg}
+              alt="Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli"
               className="w-full aspect-[4/3] object-cover haweli-photo-glow"
             />
           </div>
