@@ -11,6 +11,9 @@ import twinArchesImg from '../assets/IMG_9885.JPG'
 import fortMuralImg from '../assets/IMG_9880.JPG'
 import redFanDaybedImg from '../assets/IMG_9895.JPG'
 import timberBeamSuiteImg from '../assets/IMG_9896.JPG'
+import fortRooftopImg from '../assets/hero-fort-rooftop.png'
+import sunlitCourtyardImg from '../assets/hero-sunlit-courtyard.png'
+import blueLanternSkylineImg from '../assets/hero-blue-lantern-skyline.png'
 
 export const HERO_SLIDES = [
   {
@@ -108,4 +111,25 @@ export const HERO_SLIDES = [
     alt: 'Heritage chamber with exposed dark timber ceiling beams, carved corbels, and yellow bedding',
     orientation: 'portrait',
   },
-]
+  {
+    id: '16',
+    tabLabel: '16 — Mehrangarh Rooftop View',
+    image: fortRooftopImg,
+    alt: 'Mehrangarh Fort rising above sandstone walls and rooftop parapet at Patwa Haweli',
+    orientation: 'portrait',
+  },
+  {
+    id: '17',
+    tabLabel: '17 — Sunlit Courtyard',
+    image: sunlitCourtyardImg,
+    alt: 'Sunlit terracotta courtyard with carved jaali fanlights, dark timber door, and potted plants',
+    orientation: 'portrait',
+  },
+  {
+    id: '18',
+    tabLabel: '18 — Blue Lantern & Skyline',
+    image: blueLanternSkylineImg,
+    alt: 'Blue ceramic hanging lantern framing the Old City rooftops of Jodhpur',
+    orientation: 'portrait',
+  },
+].filter((slide, idx, arr) => arr.findIndex((s) => s.image === slide.image) === idx)
