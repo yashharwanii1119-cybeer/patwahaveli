@@ -7,8 +7,8 @@ export default function Footer() {
         <div className="md:col-span-5">
           <p className="font-serif text-2xl tracking-[0.22em] uppercase">Patwa Haweli</p>
           <p className="text-xs text-[#F8F4EE]/75 mt-2">www.patwaHawelijodhpur.com</p>
-          <p className="text-sm text-[#F8F4EE]/80 mt-4 leading-relaxed max-w-sm">
-            Near Toorji Ka Jhalra, Makrana Mohalla, Old Walled City, Jodhpur, Rajasthan 342001
+          <p className="text-sm font-medium text-[#F8F4EE] mt-4 leading-relaxed max-w-sm">
+            at Sarafa Bazaar &amp; Pungal Pada, Old Walled City, Jodhpur, Rajasthan 342001
           </p>
         </div>
 

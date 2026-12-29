@@ -71,8 +71,8 @@ export default function StorySection() {
           </div>
           <div>
             <span className="font-serif text-3xl text-[#6B2D1A]">Old City</span>
-            <p className="text-[11px] uppercase tracking-[0.22em] text-[#6E625B] mt-1">
-              Pungalpada &amp; Sarafon Ki Pole, Jodhpur
+            <p className="text-sm font-semibold tracking-normal text-[#9E472A] mt-1">
+              at Sarafa Bazaar &amp; Pungal Pada, Jodhpur
             </p>
           </div>
         </div>
