@@ -48,7 +48,7 @@ export default function StorySection() {
             Carved in red sandstone, shaped by <span className="italic">stillness.</span>
           </h2>
           <p className="mt-6 text-[#2B211E]/85 leading-[1.8] max-w-2xl">
-            A centuries-old ancestral residence in the heart of Jodhpur’s walled city near Pungalpada &amp;
+            A centuries-old ancestral residence in the heart of Jodhpur’s walled city at Pungalpada &amp;
             Sarafon Ki Pole, thoughtfully restored by Ravi &amp; Nupur Architects around heritage, culture, and
             leisure. Approached through a narrow Benaras-like passage, the 1,024 sq. ft. haweli opens into a
             central <em>noarah</em> courtyard with carved <em>jharokhas</em>, box wooden ceilings, coloured
