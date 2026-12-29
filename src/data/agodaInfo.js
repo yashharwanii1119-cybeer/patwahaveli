@@ -9,10 +9,9 @@ export const AGODA_INFO = {
   checkOut: '10:00 AM',
   receptionUntil: '09:30 PM',
   landmarks: [
-    { place: 'City Center (Nai Sarak)', dist: '~260 m' },
-    { place: 'Sardar Market & Ghanta Ghar', dist: '~700 m' },
-    { place: 'Mehrangarh Fort', dist: '~890 m' },
-    { place: 'Toorji Ka Jhalra (Stepwell)', dist: '~910 m' },
+    { place: 'Old Ghanshyam Ji Mandir', dist: 'On-site' },
+    { place: 'Juni Mandi', dist: 'Immediate' },
+    { place: 'Sarafa Bazaar', dist: 'Immediate' },
   ],
   policies: [
     'Non-smoking rooms & floors',
