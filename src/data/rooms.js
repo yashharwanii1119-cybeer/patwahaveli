@@ -8,6 +8,7 @@ import redArchSanctuaryImg from '../assets/IMG_9899.JPG'
 import chamberFourImg1 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM.jpeg'
 import chamberFourImg2 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM (1).jpeg'
 import chamberFourImg3 from '../assets/WhatsApp Image 2026-12-29 at 12.05.31 PM.jpeg'
+import chamberFiveRestoredImg from '../assets/gemini-clear-ae0d1d58-2b15-4e83-9d8a-b82af3d9e307.webp'
 
 export const ROOMS = [
   {
@@ -73,6 +74,14 @@ export const ROOMS = [
     theme: 'Marigold Yellow • Studded Antique Door',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹12,500',
+    image: chamberFiveRestoredImg,
+    images: [
+      {
+        src: chamberFiveRestoredImg,
+        alt: 'Chamber Five — The Darwaza Room with dark timber beamed ceiling, rust curtains, red-trimmed shutters, and crisp white linens at Patwa Haweli',
+      },
+    ],
+    alt: 'Chamber Five — The Darwaza Room with dark timber beamed ceiling, rust curtains, red-trimmed shutters, and crisp white linens at Patwa Haweli',
     desc: 'Behind a heavy studded antique wooden doorway marked with a brass numeral 5.',
   },
   {
