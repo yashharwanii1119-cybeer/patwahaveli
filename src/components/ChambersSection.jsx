@@ -87,7 +87,7 @@ export default function ChambersSection() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-20 max-w-2xl">
           <p className="text-[11px] uppercase tracking-[0.22em] text-[#B85A3A] mb-3">
-            The 10-Room Collection
+            The 7-Room Collection
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl font-light text-[#6B2D1A]">
             Intimate <span className="italic">Chambers</span>

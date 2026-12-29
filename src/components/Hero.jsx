@@ -43,7 +43,7 @@ export default function Hero() {
           Patwa Haweli
         </h1>
         <p className="mt-2.5 text-sm sm:text-base text-[#F8F4EE]/90 font-light">
-          Ten-room heritage sanctuary.
+          Seven-room heritage sanctuary.
         </p>
       </div>
     </section>

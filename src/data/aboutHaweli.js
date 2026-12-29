@@ -3,7 +3,7 @@ export const ABOUT_CHAPTERS = [
     id: 'patwa-haweli',
     eyebrow: 'Heritage · Culture · Leisure',
     title: 'The Patwa Haweli',
-    body: 'Patwa Haweli is a privately owned, centuries-old residence in the heart of Jodhpur’s walled city, thoughtfully restored into an intimate bed and breakfast. Approached through a narrow passage reminiscent of Benaras at Pungalpada and Sarafon Ki Pole, the haweli offers views of Mehrangarh Fort and Umaid Bhawan Palace. Its facade bears a tasteful resemblance to Patwon ki Haweli in Jaisalmer, preserving 10 rooms, carved hanging balconies, courtyards, wooden ceilings, and two rooftop terraces for Al-Fresco dining.',
+    body: 'Patwa Haweli is a privately owned, centuries-old residence in the heart of Jodhpur’s walled city, thoughtfully restored into an intimate bed and breakfast. Approached through a narrow passage reminiscent of Benaras at Pungalpada and Sarafon Ki Pole, the haweli offers views of Mehrangarh Fort and Umaid Bhawan Palace. Its facade bears a tasteful resemblance to Patwon ki Haweli in Jaisalmer, preserving 7 rooms, carved hanging balconies, courtyards, wooden ceilings, and two rooftop terraces for Al-Fresco dining.',
   },
   {
     id: 'blue-walled-city',
