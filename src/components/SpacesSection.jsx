@@ -4,7 +4,8 @@ import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
 import bambooLampImg from '../assets/IMG_9890.JPG'
 import twinArchesImg from '../assets/IMG_9885.JPG'
-import spacesReelVideo from '../assets/spaces-reel.mov'
+import spacesCourtyardVideo from '../assets/spaces-courtyard-loop.mp4'
+import spacesCourtyardPoster from '../assets/spaces-courtyard-poster.jpg'
 
 const SPACES_GALLERY = [
   { src: canopyEveningImg, alt: 'Evening rooftop canopy and courtyard steps at Patwa Haweli' },
@@ -63,27 +64,30 @@ export default function SpacesSection() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
-            <video
-              ref={videoRef}
-              src={spacesReelVideo}
-              autoPlay
-              loop
-              muted
-              playsInline
-              disableRemotePlayback
-              controls={false}
-              onEnded={(e) => {
-                e.currentTarget.currentTime = 0
-                e.currentTarget.play().catch(() => {})
-              }}
-              onPause={(e) => {
-                if (document.visibilityState === 'visible') {
+          <div className="lg:col-span-7">
+            <div className="aspect-[9/16] w-full max-w-[380px] mx-auto overflow-hidden rounded-sm bg-[#2B211E]">
+              <video
+                ref={videoRef}
+                src={spacesCourtyardVideo}
+                poster={spacesCourtyardPoster}
+                autoPlay
+                loop
+                muted
+                playsInline
+                disableRemotePlayback
+                controls={false}
+                onEnded={(e) => {
+                  e.currentTarget.currentTime = 0
                   e.currentTarget.play().catch(() => {})
-                }
-              }}
-              className="w-full aspect-[16/10] object-cover haweli-photo-glow"
-            />
+                }}
+                onPause={(e) => {
+                  if (document.visibilityState === 'visible') {
+                    e.currentTarget.play().catch(() => {})
+                  }
+                }}
+                className="w-full h-full object-contain"
+              />
+            </div>
           </div>
         </div>
 
