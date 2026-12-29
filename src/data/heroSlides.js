@@ -18,6 +18,8 @@ export const HERO_SLIDES = [
     tabLabel: '01 — The Facade',
     image: facadeImg,
     alt: 'Carved red sandstone jharokha facade of Patwa Haweli in Jodhpur',
+    orientation: 'portrait',
+    aspectRatio: '9/16',
   },
   {
     id: '02',

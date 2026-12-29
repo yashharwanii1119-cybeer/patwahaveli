@@ -21,7 +21,7 @@ export default function Hero() {
           key={slide.id}
           src={slide.image}
           alt={slide.alt}
-          className={`absolute inset-0 w-full h-[100svh] object-cover object-center haweli-photo-glow transition-opacity duration-350 ${
+          className={`absolute inset-0 w-full h-[100svh] object-cover object-top sm:object-cover haweli-photo-glow transition-opacity duration-350 ${
             idx === index ? 'opacity-100' : 'opacity-0'
           }`}
         />
