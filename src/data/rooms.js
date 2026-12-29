@@ -20,7 +20,7 @@ export const ROOMS = [
     name: 'The Bamboo Lantern Suite',
     theme: 'Rajasthani Crimson • Woven Bamboo Glow',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹14,500',
+    tariff: '₹1,200',
     image: chamberOneImg,
     images: [
       { src: chamberOneImg, alt: 'The Bamboo Lantern Suite with crimson arch, woven bamboo pendant, dark shutters, and bed' },
@@ -35,7 +35,7 @@ export const ROOMS = [
     name: 'The Family Courtyard Suite',
     theme: 'Saffron & Teak • Carved Jharokha',
     specs: '4 Guests • En-suite Bath • AC',
-    tariff: '₹16,500',
+    tariff: '₹1,200',
     image: familyCourtyardImg,
     alt: 'Family Courtyard Suite at Patwa Haweli',
     desc: 'Carved hanging balconies, hidden timber storage, and views toward the central dining space.',
@@ -46,7 +46,7 @@ export const ROOMS = [
     name: 'The Red-Trimmed Arch Sanctuary',
     theme: 'Terracotta Arch • Brass Vessel Niches',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹14,500',
+    tariff: '₹1,200',
     image: redArchSanctuaryImg,
     images: [
       { src: redArchSanctuaryImg, alt: 'The Red-Trimmed Arch Sanctuary with dark timber beamed ceiling, red-trimmed windows, and teal floral bedding' },
@@ -60,7 +60,7 @@ export const ROOMS = [
     name: 'The Fort View Terrace Suite',
     theme: 'Mehrangarh Horizon • Evening Seating',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹15,000',
+    tariff: '₹3,000',
     image: chamberFourImg1,
     images: [
       { src: chamberFourImg1, alt: 'The Fort View Terrace Suite interior at Patwa Haweli' },
@@ -76,7 +76,7 @@ export const ROOMS = [
     name: 'Chamber Five — The Darwaza Room',
     theme: 'Marigold Yellow • Studded Antique Door',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹12,500',
+    tariff: '₹1,800',
     image: chamberFiveRestoredImg,
     images: [
       {
@@ -93,7 +93,7 @@ export const ROOMS = [
     name: 'The Heritage Jharokha Suite',
     theme: 'Traditional Timber & Marwar Textiles',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹12,000',
+    tariff: '₹3,500',
     image: chamberSixImg1,
     images: [
       {
@@ -114,7 +114,7 @@ export const ROOMS = [
     name: 'The Chhatri Terrace Chamber',
     theme: 'Sandstone Ochre • Rooftop Access',
     specs: '2 Guests • En-suite Bath • AC',
-    tariff: '₹15,500',
+    tariff: '₹1,800',
     image: chamberSevenRestoredImg,
     images: [
       {

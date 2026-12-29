@@ -17,7 +17,7 @@ const CHAMBERS = [
     image: chamberOneImg,
     alt: 'Deluxe Suite at Patwa Haweli with traditional Rajasthani textiles and carved niches',
     desc: 'Themed in warm Rajasthani hues with turban-woven curtains, box wooden ceilings, and coloured glass ventilators casting dynamic light patterns.',
-    tariff: '₹14,500',
+    tariff: '₹1,200',
   },
   {
     num: '02',
@@ -26,7 +26,7 @@ const CHAMBERS = [
     image: familyCourtyardImg,
     alt: 'Family Suite at Patwa Haweli with carved hanging balconies and ancestral wooden details',
     desc: 'Spacious family chamber featuring carved hanging balconies, antique brass artefacts, and direct views toward the open central dining space.',
-    tariff: '₹16,500',
+    tariff: '₹1,200',
   },
   {
     num: '03',
@@ -35,7 +35,7 @@ const CHAMBERS = [
     image: redArchSanctuaryImg,
     alt: 'Red-trimmed arched sanctuary suite with brass vessel niches and recessed black wooden shutter window',
     desc: 'Framed by a carved terracotta archway and sheer saffron-red curtains, this quiet suite features recessed black wooden shutters and lime-washed alcoves.',
-    tariff: '₹14,500',
+    tariff: '₹1,200',
   },
   {
     num: '05',
@@ -44,7 +44,7 @@ const CHAMBERS = [
     image: chamberFive,
     alt: 'Chamber 5 behind a heavy studded dark antique wooden doorway with golden numeral 5 and sunlit yellow curtains',
     desc: 'Entered through a heavy studded antique wooden doorway marked with a brass numeral 5, opening into bright lime-washed walls and sunlit yellow drapes.',
-    tariff: '₹12,500',
+    tariff: '₹1,800',
   },
 ]
 
