@@ -1,5 +1,12 @@
 import { useState, useEffect } from 'react'
-import { Calendar, Users, CheckCircle2, Phone, MessageCircle } from 'lucide-react'
+import { Calendar, Users, CheckCircle2, Phone, MessageCircle, Mail } from 'lucide-react'
+import {
+  WHATSAPP_NUMBER,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  CONTACT_EMAIL_HREF,
+} from '../config/contact'
 
 const SUITE_OPTIONS = [
   'The Timber-Beam Tibari Suite',
@@ -48,20 +55,27 @@ export default function ReservationSection({ selectedSuite }) {
 
           <div className="mt-8 flex flex-col gap-3">
             <a
-              href="https://wa.me/912910000000"
+              href={`https://wa.me/${WHATSAPP_NUMBER}`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center justify-center gap-3 px-5 py-3.5 bg-[#C59B4E] text-[#1B3022] text-xs uppercase tracking-[0.2em] font-semibold hover:bg-[#EDE2D2] transition-colors"
             >
               <MessageCircle size={16} />
-              <span>WhatsApp Haveli Concierge</span>
+              <span>WhatsApp Haweli Concierge</span>
             </a>
             <a
-              href="tel:+912912600000"
+              href={CONTACT_PHONE_HREF}
               className="inline-flex items-center justify-center gap-3 px-5 py-3.5 border border-[#C59B4E]/50 text-[#F5EFE6] text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#F5EFE6]/10 transition-colors"
             >
               <Phone size={16} className="text-[#C59B4E]" />
-              <span>Call +91 291 260 0000</span>
+              <span>Call {CONTACT_PHONE}</span>
+            </a>
+            <a
+              href={CONTACT_EMAIL_HREF}
+              className="inline-flex items-center justify-center gap-3 px-5 py-3.5 border border-[#C59B4E]/50 text-[#F5EFE6] text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#F5EFE6]/10 transition-colors"
+            >
+              <Mail size={16} className="text-[#C59B4E]" />
+              <span>{CONTACT_EMAIL}</span>
             </a>
           </div>
         </div>

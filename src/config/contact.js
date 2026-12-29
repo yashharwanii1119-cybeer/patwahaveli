@@ -1,5 +1,9 @@
 // Replace with Patwa Haweli's official WhatsApp number (digits only, with country code 91)
-export const WHATSAPP_NUMBER = '919829000000'
+export const WHATSAPP_NUMBER = '919829024666'
+export const CONTACT_EMAIL = 'patwahaweli@gmail.com'
+export const CONTACT_PHONE = '+91 9829028864'
+export const CONTACT_PHONE_HREF = 'tel:+919829028864'
+export const CONTACT_EMAIL_HREF = 'mailto:patwahaweli@gmail.com'
 
 export const HAWELI_LOCATION = {
   lat: 26.292058,
