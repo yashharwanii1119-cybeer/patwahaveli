@@ -2,6 +2,15 @@ import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
 import bambooLampImg from '../assets/IMG_9890.JPG'
+import twinArchesImg from '../assets/IMG_9885.JPG'
+
+const SPACES_GALLERY = [
+  { src: canopyEveningImg, alt: 'Evening rooftop canopy and courtyard steps at Patwa Haweli' },
+  { src: bambooLampImg, alt: 'Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli' },
+  { src: twinArchesImg, alt: 'Twin scalloped arches and courtyard glow at Patwa Haweli' },
+  { src: fortTerraceNightImg, alt: 'Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night' },
+  { src: jaaliDuskImg, alt: 'Lantern-lit carved jaali parapet wall and potted plants at dusk' },
+].filter((item, index, arr) => arr.findIndex((t) => t.src === item.src) === index)
 
 export default function SpacesSection() {
   return (
@@ -35,41 +44,15 @@ export default function SpacesSection() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={canopyEveningImg}
-              alt="Evening rooftop canopy and courtyard steps at Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-            />
-          </div>
-          <div className="overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={bambooLampImg}
-              alt="Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-            />
-          </div>
-          <div className="overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={bambooLampImg}
-              alt="Woven bamboo pendant lamp casting warm radial light patterns at Patwa Haweli"
-              className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-            />
-          </div>
-          <div className="overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={fortTerraceNightImg}
-              alt="Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night"
-              className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-            />
-          </div>
-          <div className="overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={jaaliDuskImg}
-              alt="Lantern-lit carved jaali parapet wall and potted plants at dusk"
-              className="w-full aspect-[4/3] object-cover object-[center_35%] haweli-photo-glow"
-            />
-          </div>
+          {SPACES_GALLERY.map((item) => (
+            <div key={item.src} className="overflow-hidden bg-[#EFE8DE]">
+              <img
+                src={item.src}
+                alt={item.alt}
+                className="w-full aspect-[4/3] object-cover object-center haweli-photo-glow"
+              />
+            </div>
+          ))}
         </div>
       </div>
     </section>
