@@ -70,7 +70,6 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#F8F4EE]/65">
         <span>© {new Date().getFullYear()} Patwa Haweli, Jodhpur. All rights reserved.</span>
-        <span className="uppercase tracking-[0.2em] text-[10px]">Managed by VECTORA</span>
       </div>
     </footer>
   )
