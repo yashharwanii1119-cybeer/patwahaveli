@@ -1,6 +1,6 @@
 export const AGODA_INFO = {
   propertyName: 'Patwa Haweli Guest House',
-  address: 'Tapadiyon ki Gali, Pungal Para, Nai Sarak, Jodhpur, Rajasthan, India, 342001',
+  address: 'Old Ghanshyam Ji Mandir, Juni Mandi, Sarafa Bazaar, Jodhpur, Rajasthan, India, 342001',
   opened: '1814',
   renovated: '2023',
   floors: '2 Floors',

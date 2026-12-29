@@ -6,6 +6,9 @@ export const HAWELI_LOCATION = {
   lng: 73.015030,
   dms: '26°17\'31.4"N 73°00\'54.1"E',
   plusCode: '72R8+R2C Jodhpur, Rajasthan',
+  landmark: 'Old Ghanshyam Ji Mandir',
+  locality: 'Juni Mandi',
+  bazaar: 'Sarafa Bazaar',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=26.292058,73.015030',
   mapsEmbedUrl: 'https://www.google.com/maps?q=26.292058,73.015030&z=17&output=embed',
 }
