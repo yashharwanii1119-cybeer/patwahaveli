@@ -9,6 +9,8 @@ import chamberFourImg1 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM.
 import chamberFourImg2 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM (1).jpeg'
 import chamberFourImg3 from '../assets/WhatsApp Image 2026-12-29 at 12.05.31 PM.jpeg'
 import chamberFiveRestoredImg from '../assets/gemini-clear-ae0d1d58-2b15-4e83-9d8a-b82af3d9e307.webp'
+import chamberSixImg1 from '../assets/IMG_9864.JPG'
+import chamberSixImg2 from '../assets/IMG_9865.JPG'
 
 export const ROOMS = [
   {
@@ -87,10 +89,22 @@ export const ROOMS = [
   {
     id: 'chamber-06',
     num: '06',
-    name: 'The Brass Artefact Alcove',
-    theme: 'Indigo & Ochre • Hand-Painted Walls',
+    name: 'The Heritage Jharokha Suite',
+    theme: 'Traditional Timber & Marwar Textiles',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹12,000',
+    image: chamberSixImg1,
+    images: [
+      {
+        src: chamberSixImg1,
+        alt: 'The Heritage Jharokha Suite with timber-beamed ceiling, golden-to-rust bedding, patterned pillows, red-framed shutters, and woven stool at Patwa Haweli',
+      },
+      {
+        src: chamberSixImg2,
+        alt: 'The Heritage Jharokha Suite with terracotta bedcover, folded quilt, red-framed shutters, and hanging Rajasthani puppets at Patwa Haweli',
+      },
+    ],
+    alt: 'The Heritage Jharokha Suite at Patwa Haweli',
     desc: 'Quiet ground-level chamber with Rajasthani wall paintings and heirloom brass decoratives.',
   },
   {
