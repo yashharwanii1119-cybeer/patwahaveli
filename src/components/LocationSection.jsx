@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { MapPin, ExternalLink, Copy, Check } from 'lucide-react'
 import { AGODA_INFO } from '../data/agodaInfo'
+import { HAWELI_LOCATION } from '../config/contact'
 
 export default function LocationSection() {
   const [copied, setCopied] = useState(false)
@@ -34,7 +35,7 @@ export default function LocationSection() {
                 <span>{copied ? 'Address Copied' : 'Copy Address'}</span>
               </button>
               <a
-                href="https://maps.google.com/?q=Tapadiyon+ki+Gali,+Pungal+Para,+Nai+Sarak,+Jodhpur,+Rajasthan+342001"
+                href={HAWELI_LOCATION.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.2em] text-[#9E472A] hover:text-[#6B2D1A]"
@@ -67,7 +68,7 @@ export default function LocationSection() {
         <div className="lg:col-span-6 bg-[#F8F4EE] border border-[#6B2D1A]/20 p-3">
           <iframe
             title="Patwa Haweli Jodhpur Location Map"
-            src="https://www.google.com/maps?q=Tapadiyon+ki+Gali,+Pungal+Para,+Nai+Sarak,+Jodhpur,+Rajasthan+342001&output=embed"
+            src={HAWELI_LOCATION.mapsEmbedUrl}
             className="w-full h-[420px] border-0"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
