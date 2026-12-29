@@ -20,6 +20,9 @@ export const HERO_SLIDES = [
     alt: 'Carved red sandstone jharokha facade of Patwa Haweli in Jodhpur',
     orientation: 'portrait',
     aspectRatio: '9/16',
+    desktopObjectPosition: '50% 58%',
+    mobileObjectPosition: '50% 42%',
+    desktopScale: 1,
   },
   {
     id: '02',

@@ -84,7 +84,7 @@ export default function ChamberLightbox({ room, slideIndex, onChangeSlide, onClo
         <img
           src={active.src}
           alt={active.alt}
-          className="object-contain max-h-[78vh] w-auto max-w-full mx-auto"
+          className="object-contain max-h-[85vh] max-w-[92vw] w-auto mx-auto"
         />
 
         {gallery.length > 1 && (

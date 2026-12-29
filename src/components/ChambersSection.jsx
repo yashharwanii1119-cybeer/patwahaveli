@@ -104,7 +104,7 @@ export default function ChambersSection() {
                 <img
                   src={chamber.image}
                   alt={chamber.alt}
-                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 hover:scale-[1.03]"
+                  className="w-full aspect-[4/3] object-cover object-[center_35%] transition-transform duration-700 hover:scale-[1.03]"
                 />
               </div>
 

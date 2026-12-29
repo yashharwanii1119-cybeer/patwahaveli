@@ -14,14 +14,18 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative w-full h-[100svh] min-h-[640px] overflow-hidden flex items-end bg-[#2B211E] text-[#F8F4EE]"
+      className="relative w-full h-[100svh] min-h-[560px] max-h-[960px] overflow-hidden flex items-end bg-[#2B211E] text-[#F8F4EE]"
     >
       {HERO_SLIDES.map((slide, idx) => (
         <img
           key={slide.id}
           src={slide.image}
           alt={slide.alt}
-          className={`absolute inset-0 w-full h-[100svh] object-cover object-top sm:object-cover haweli-photo-glow transition-opacity duration-350 ${
+          style={{
+            '--pos-mobile': slide.mobileObjectPosition || '50% 50%',
+            '--pos-desktop': slide.desktopObjectPosition || '50% 45%',
+          }}
+          className={`absolute inset-0 w-full h-full object-cover object-[var(--pos-mobile)] md:object-[var(--pos-desktop)] haweli-photo-glow transition-opacity duration-350 ${
             idx === index ? 'opacity-100' : 'opacity-0'
           }`}
         />
