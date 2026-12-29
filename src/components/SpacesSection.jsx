@@ -1,8 +1,10 @@
+import { useEffect, useRef } from 'react'
 import fortTerraceNightImg from '../assets/IMG_9840.JPG'
 import jaaliDuskImg from '../assets/IMG_9843.JPG'
 import canopyEveningImg from '../assets/IMG_9874.JPG'
 import bambooLampImg from '../assets/IMG_9890.JPG'
 import twinArchesImg from '../assets/IMG_9885.JPG'
+import spacesReelVideo from '../assets/spaces-reel.mov'
 
 const SPACES_GALLERY = [
   { src: canopyEveningImg, alt: 'Evening rooftop canopy and courtyard steps at Patwa Haweli' },
@@ -13,6 +15,33 @@ const SPACES_GALLERY = [
 ].filter((item, index, arr) => arr.findIndex((t) => t.src === item.src) === index)
 
 export default function SpacesSection() {
+  const videoRef = useRef(null)
+
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video) return
+
+    const ensurePlaying = () => {
+      video.muted = true
+      video.defaultMuted = true
+      if (video.paused) {
+        video.play().catch(() => {})
+      }
+    }
+
+    ensurePlaying()
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible') {
+        ensurePlaying()
+      }
+    }
+
+    document.addEventListener('visibilitychange', handleVisibility)
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibility)
+    }
+  }, [])
+
   return (
     <section
       id="spaces"
@@ -35,10 +64,25 @@ export default function SpacesSection() {
           </div>
 
           <div className="lg:col-span-7 overflow-hidden bg-[#EFE8DE]">
-            <img
-              src={fortTerraceNightImg}
-              alt="Rooftop terrace seating overlooking illuminated Mehrangarh Fort at night"
-              className="w-full aspect-[16/10] object-cover object-[center_35%] haweli-photo-glow"
+            <video
+              ref={videoRef}
+              src={spacesReelVideo}
+              autoPlay
+              loop
+              muted
+              playsInline
+              disableRemotePlayback
+              controls={false}
+              onEnded={(e) => {
+                e.currentTarget.currentTime = 0
+                e.currentTarget.play().catch(() => {})
+              }}
+              onPause={(e) => {
+                if (document.visibilityState === 'visible') {
+                  e.currentTarget.play().catch(() => {})
+                }
+              }}
+              className="w-full aspect-[16/10] object-cover haweli-photo-glow"
             />
           </div>
         </div>
