@@ -1,4 +1,11 @@
-import { buildWhatsAppBookingUrl } from '../config/contact'
+import {
+  buildWhatsAppBookingUrl,
+  CONTACT_EMAIL,
+  CONTACT_EMAIL_HREF,
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+  WHATSAPP_NUMBER,
+} from '../config/contact'
 
 export default function Footer() {
   return (
@@ -14,13 +21,33 @@ export default function Footer() {
 
         <div className="md:col-span-4 flex flex-col gap-3">
           <span className="text-[11px] uppercase tracking-[0.22em] text-[#F8F4EE]/65">
-            Reservations
+            Contact &amp; Reservations
           </span>
+          <a
+            href={CONTACT_PHONE_HREF}
+            className="text-sm text-[#F8F4EE] tabular-nums hover:underline underline-offset-4 decoration-[#B89352] w-fit"
+          >
+            Call: {CONTACT_PHONE}
+          </a>
+          <a
+            href={`https://wa.me/${WHATSAPP_NUMBER}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-[#F8F4EE] tabular-nums hover:underline underline-offset-4 decoration-[#B89352] w-fit"
+          >
+            WhatsApp: +91 {WHATSAPP_NUMBER.slice(2)}
+          </a>
+          <a
+            href={CONTACT_EMAIL_HREF}
+            className="text-sm text-[#F8F4EE] break-all hover:underline underline-offset-4 decoration-[#B89352] w-fit"
+          >
+            Email: {CONTACT_EMAIL}
+          </a>
           <a
             href={buildWhatsAppBookingUrl('General Stay Inquiry')}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm text-[#F8F4EE] underline underline-offset-4 decoration-[#B89352] hover:opacity-80 transition-opacity w-fit"
+            className="mt-1 text-sm text-[#F8F4EE] underline underline-offset-4 decoration-[#B89352] hover:opacity-80 transition-opacity w-fit"
           >
             Inquire via WhatsApp →
           </a>
