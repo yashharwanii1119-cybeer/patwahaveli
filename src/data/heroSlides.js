@@ -117,6 +117,8 @@ export const HERO_SLIDES = [
     image: fortRooftopImg,
     alt: 'Mehrangarh Fort rising above sandstone walls and rooftop parapet at Patwa Haweli',
     orientation: 'portrait',
+    desktopObjectPosition: '50% 62%',
+    mobileObjectPosition: '50% 55%',
   },
   {
     id: '17',
@@ -124,6 +126,8 @@ export const HERO_SLIDES = [
     image: sunlitCourtyardImg,
     alt: 'Sunlit terracotta courtyard with carved jaali fanlights, dark timber door, and potted plants',
     orientation: 'portrait',
+    desktopObjectPosition: '50% 30%',
+    mobileObjectPosition: '50% 35%',
   },
   {
     id: '18',
@@ -131,5 +135,7 @@ export const HERO_SLIDES = [
     image: blueLanternSkylineImg,
     alt: 'Blue ceramic hanging lantern framing the Old City rooftops of Jodhpur',
     orientation: 'portrait',
+    desktopObjectPosition: '50% 82%',
+    mobileObjectPosition: '50% 65%',
   },
 ].filter((slide, idx, arr) => arr.findIndex((s) => s.image === slide.image) === idx)
