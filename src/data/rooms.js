@@ -5,6 +5,9 @@ import chamberOneImg from '../assets/IMG_9902.JPG'
 import chamberOneLoungeImg from '../assets/IMG_9904.JPG'
 import familyCourtyardImg from '../assets/IMG_9906.JPG'
 import redArchSanctuaryImg from '../assets/IMG_9899.JPG'
+import chamberFourImg1 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM.jpeg'
+import chamberFourImg2 from '../assets/WhatsApp Image 2026-12-29 at 12.05.30 PM (1).jpeg'
+import chamberFourImg3 from '../assets/WhatsApp Image 2026-12-29 at 12.05.31 PM.jpeg'
 
 export const ROOMS = [
   {
@@ -54,6 +57,13 @@ export const ROOMS = [
     theme: 'Mehrangarh Horizon • Evening Seating',
     specs: '2 Guests • En-suite Bath • AC',
     tariff: '₹15,000',
+    image: chamberFourImg1,
+    images: [
+      { src: chamberFourImg1, alt: 'The Fort View Terrace Suite interior at Patwa Haweli' },
+      { src: chamberFourImg2, alt: 'The Fort View Terrace Suite seating and heritage details at Patwa Haweli' },
+      { src: chamberFourImg3, alt: 'The Fort View Terrace Suite view at Patwa Haweli' },
+    ],
+    alt: 'The Fort View Terrace Suite at Patwa Haweli',
     desc: 'Direct access to the evening rooftop terrace overlooking illuminated Mehrangarh Fort.',
   },
   {
